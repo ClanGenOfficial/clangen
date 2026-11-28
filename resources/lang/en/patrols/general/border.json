@@ -4834,7 +4834,7 @@
             }
         },
         "chance_of_success": 10,
-        "patrol_art": "cat_sprites/gen_bord_otherclan_RgRg",
+        "patrol_art": "cat_sprites/gen_bord_twocathostile_RgRg",
         "intro_strings": [
             "As the patrol is marking the border lines, a gang of rogues burst out from cover! An ambush!",
             "As the patrol is marking the border lines, a gang of rogues stalk into view to confront the Clan cats!",
@@ -4897,7 +4897,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/gen_bord_roguerunaway_RgRg",
+                "outcome_art": "cat_sprites/gen_battle_RgWr",
                 "strings": [
                     "s_c0 immediately leaps to protect {PRONOUN/s_c0/poss} Clanmates. {PRONOUN/s_c0/poss/CAP} ferocity in battle terrifies the rogues. Realizing that they've sorely underestimated the Clan cats, the rogues turn tail and run.",
                     "s_c0 revels in the battle, leaping into the fray with {PRONOUN/s_c0/poss} teeth bared and claws unsheathed. The rogues are quickly driven away by the patrol.",
