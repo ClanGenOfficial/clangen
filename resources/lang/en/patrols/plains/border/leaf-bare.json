@@ -83,7 +83,7 @@
                         "values": [
                             "respect"
                         ],
-                        "amount": 15,
+                        "amount": 10,
                         "log": {
                             "cats_from": "cat_from learned about running endurance from cat_to."
                         }
@@ -115,6 +115,9 @@
                     "r_c0": {},
                     "s_c0": {
                         "stat": {
+                            "skill": [
+                                "INSIGHTFUL,1"
+                            ],
                             "trait": [
                                 "responsible",
                                 "compassionate",
@@ -124,7 +127,6 @@
                             ]
                         },
                         "prior_abbreviation": [
-                            "-p_l",
                             "-r_c0"
                         ]
                     }
@@ -140,9 +142,10 @@
                         ],
                         "mutual": false,
                         "values": [
-                            "trust"
+                            "trust",
+                            "like"
                         ],
-                        "amount": 15,
+                        "amount": 10,
                         "log": {
                             "cats_from": "cat_from was grateful that cat_to noticed {PRONOUN/cat_from/object} struggling in the cold and found some shelter."
                         }
@@ -191,7 +194,7 @@
                         ],
                         "amount": 10,
                         "log": {
-                            "cats_from": "cat_to noticed that cat_from was struggling on patrol and decided to take the patrol back to camp early."
+                            "cats_from": "cat_to noticed that cat_from was struggling on patrol and decided to return to camp early."
                         }
                     }
                 ],
@@ -236,14 +239,14 @@
                         "cats": [
                             "s_c0"
                         ],
-                        "history": "This cat was killed after continuing to patrol the far border while injured by a young, inexperienced cougar."
+                        "history": "This cat was killed by a cougar after continuing to patrol the far border while injured."
                     }
                 ]
             },
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l really pushes them to be able to patrol all the far border in a single patrol. They make it, and are congratulated on the achievement when they come back into camp after dark, panting, but everyone who went out in the snow is more tired than they should be, and some have clearly gotten frostbite."
+                    "p_l really pushes them to be able to patrol all ofthe far border in a single patrol. They're congratulated on the achievement when they come back into camp after dark, panting, but everyone who went out in the snow is more tired than they should be, and some have clearly gotten frostbite."
                 ],
                 "exp_gained": 0,
                 "relationship_changes": [
@@ -296,7 +299,7 @@
                         ],
                         "amount": -10,
                         "log": {
-                            "cats_from": "cat_to pushed cat_from to finish a long patrol in the extreme cold, and the patrol suffered for it."
+                            "cats_from": "cat_to pushed {PRONOUN/cat_to/poss} patrol to finish a long trek in the extreme cold, and cat_from patrol suffered for it."
                         }
                     }
                 ],
@@ -306,17 +309,7 @@
                             "patrol_cats"
                         ],
                         "condition": [
-                            "dangerously_cold"
-                        ],
-                        "scar_history": "m_c carried the marks of frostbite on {PRONOUN/m_c/poss} pelt from a freezing border patrol in leaf-bare.",
-                        "death_history": "m_c died from frostbite after a freezing border patrol in leaf-bare."
-                    },
-                    {
-                        "cats": [
-                            "some_patrol"
-                        ],
-                        "condition": [
-                            "frostbite"
+                            "cold_injury"
                         ],
                         "scar_history": "m_c carried the marks of frostbite on {PRONOUN/m_c/poss} pelt from a freezing border patrol in leaf-bare.",
                         "death_history": "m_c died from frostbite after a freezing border patrol in leaf-bare."
@@ -326,7 +319,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l really pushes them to be able to patrol all the far border in a single patrol. But s_c0 brings everything to a halt, spotting that some of the patrol are beginning to feel the effects of the cold, and insisting they return home. It saves anyone else from being harmed by the cold."
+                    "p_l really pushes them to be able to patrol all of the far border in a single patrol. But s_c0 brings everything to a halt, spotting that some of the patrol are beginning to feel the effects of the cold, and insisting they return home. It saves anyone else from being harmed by the cold."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -336,8 +329,7 @@
                             ]
                         },
                         "prior_abbreviation": [
-                            "-p_l",
-                            "-r_c0"
+                            "-p_l"
                         ]
                     }
                 },
@@ -637,7 +629,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyote",
+                "outcome_art": "animals/gen_coyote",
                 "strings": [
                     "With the border here so flat, there's no trees to climb to escape. But s_c0 thinks of everything; they go to a well-known burrow that the apprentices play in all the time. It's not a moment too soon, the coyote wanders straight past the entrance as it hunts for field mice, the cats within crouched and silent."
                 ],
@@ -676,7 +668,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyote",
+                "outcome_art": "animals/gen_coyote",
                 "strings": [
                     "That isn't just the sound of a coyote, that's the sound of a coyote calling for a mate, s_c0 hisses. It's not good, it means there'll be males attracted in by that female, and the cats return home quickly and silently. c_n needs to know about the danger in the borderlands."
                 ],
@@ -845,7 +837,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyotedanger",
+                "outcome_art": "animals/gen_coyotedanger",
                 "strings": [
                     "That yip seemed a little weird. Ears pricked, the patrol stalks closer, crossing the border. On the other side, a female assesses the males trying to court her. One discovers r_c0 and decides that cat would make a nice courting gift. The patrol runs in to save {PRONOUN/r_c0/object}, finding refuge crammed in a rabbit burrow as the coyotes howl outside."
                 ],
@@ -976,7 +968,7 @@
             },
             {
                 "frequency": 1,
-                "outcome_art": "animals/animals/gen_coyotedanger",
+                "outcome_art": "animals/gen_coyotedanger",
                 "strings": [
                     "s_c0 tries to take the lion's share of the effort to lead the coyote away, but {PRONOUN/s_c0/poss} strength fails {PRONOUN/s_c0/object} and the rest of the patrol needs to rescue {PRONOUN/s_c0/object}, cutting short the results of the patrol. Instead, everyone knows the coyote could still be lurking on their borders."
                 ],
@@ -1128,7 +1120,7 @@
         "success_outcomes": [
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyoterun",
+                "outcome_art": "animals/gen_coyoterun",
                 "strings": [
                     "The warriors share a glance and a nod. They have enough cats to try and tackle this problem. Spreading out, they use a search pattern they've all been trained in to isolate the adult coyote's location, and the cover of the snow drifts to approach stealthily. r_c0 starts the battle strong, sinking {PRONOUN/r_c0/poss} teeth into the coyote's hamstring, and the rest of the patrol break cover with screeches, driving the coyote away from c_n."
                 ],
@@ -1189,7 +1181,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyoterun",
+                "outcome_art": "animals/gen_coyoterun",
                 "strings": [
                     "s_c0 uses {PRONOUN/s_c0/poss} tracking talents to lead the patrol to their enemy. They find the coyote huddled up, tail tucked over its running nose, with prey stolen from c_n lying at its feet while it warms up from the frost. Not only does the patrol manage to maul the canine, they also recapture the food."
                 ],
@@ -1295,7 +1287,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyoterun",
+                "outcome_art": "animals/gen_coyoterun",
                 "strings": [
                     "That yip seemed a little weird. Ears pricked, the patrol stalks closer, crossing the border. On the other side, a female assesses the males trying to court her. None notice the cats, but the patrol looks at each other with dismay. It's extremely dangerous to attack so many coyotes at once, even with a large border patrol, but s_c0 leads them to attack anyway, and miraculously, the cats drive the pack away from c_n."
                 ],
@@ -1526,7 +1518,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyoterun",
+                "outcome_art": "animals/gen_coyoterun",
                 "strings": [
                     "A yip sounds from close by. s_c0 has just enough time to yell out a plan, leading the whole large patrol in a skillful battle plan against the coyote that protects the cats from the chance of injury. The coyote tucks tail, and runs for more friendly lands."
                 ],
@@ -1751,7 +1743,7 @@
             },
             {
                 "frequency": 1,
-                "outcome_art": "animals/animals/gen_coyotedanger",
+                "outcome_art": "animals/gen_coyotedanger",
                 "strings": [
                     "That yip seemed a little weird. Ears pricked, the patrol stalks closer, crossing the border. On the other side, a female assesses the males trying to court her. One discovers r_c0, and decides that cat would make a nice courting gift. The patrol runs in to save {PRONOUN/r_c0/object}, finding refuge crammed in a rabbit burrow as the coyotes howl outside."
                 ],
@@ -1857,7 +1849,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyotedanger",
+                "outcome_art": "animals/gen_coyotedanger",
                 "strings": [
                     "That yip seemed a little weird. Ears pricked, the patrol stalks closer, crossing the border. On the other side, a female assesses the males trying to court her. None notice the cats, but the patrol looks at each other with dismay. It's extremely dangerous to attack so many coyotes at once, even with a large border patrol, but s_c0 leads an attack anyway. It is a mistake."
                 ],
@@ -2013,7 +2005,7 @@
             },
             {
                 "frequency": 1,
-                "outcome_art": "animals/animals/gen_coyotedanger",
+                "outcome_art": "animals/gen_coyotedanger",
                 "strings": [
                     "The patrol tries to keep watch on the coyote from a distance, but it spots the cats and they have to scatter. It's not as bad as it could've been though; r_c0 manages to keep track of the coyote's position, and it doesn't come any further into c_n territory."
                 ],
@@ -2024,7 +2016,7 @@
             },
             {
                 "frequency": 1,
-                "outcome_art": "animals/animals/gen_coyotedanger",
+                "outcome_art": "animals/gen_coyotedanger",
                 "strings": [
                     "s_c0 tries to show off {PRONOUN/s_c0/poss} strength as the patrol bounds toward battle, but it gets in the way of the attack. Without everyone committed to driving the coyote off, the patrol has to fall back, but they do so in good order."
                 ],
@@ -3112,7 +3104,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/animals/gen_coyoterun",
+                "outcome_art": "animals/gen_coyoterun",
                 "strings": [
                     "p_l and r_c0 pull snow away from the entrance, digging down to confirm the discovery. They nearly fall on the young coyote sheltering inside the shallow hole, and there's a shocked, violent scramble as every animal involved lashes out and retreats, everyone coming out worse for wear."
                 ],
@@ -3196,23 +3188,19 @@
             "normal adult": [
                 1,
                 1
-            ],
-            "apprentice": [
-                1,
-                1
             ]
         },
         "involved_cats": {
-            "r_c1": {
+            "r_c0": {
                 "status": [
                     "apprentice"
                 ]
             }
         },
         "chance_of_success": 20,
-        "patrol_art": "cat_sprites/gen_hunt_mentor_app",
+        "patrol_art": "cat_sprites/mtn_train_LB_snowcrunching_WrAp",
         "intro_strings": [
-            "Trotting along the track that marks the border with r_c1, p_l spots the entrance to an unfamiliar hole in the ground."
+            "Trotting with r_c0 along the track that marks the border, p_l spots the entrance to an unfamiliar hole in the ground."
         ],
         "decline_strings": [
             "p_l decides not to check the tunnels. After all, who knows what might be hiding inside?"
@@ -3220,17 +3208,10 @@
         "success_outcomes": [
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
+                "outcome_art": "backgrounds/gen_dirttunnel",
                 "strings": [
-                    "Checking the new tunnels proves a good move — not only are they unoccupied, albeit with snow and grass stalks blown into the shallow chamber's terminus, but the tunnels immediately prove necessary. A rainstorm rolls in, too warm for snow or sleet but too cold to be out walking in. p_l and r_c1 shelter in their newly found refuge."
+                    "Checking the new tunnels proves a good move — not only are they unoccupied, albeit with snow and grass stalks blown into the shallow chamber's terminus, but the tunnels immediately prove necessary. A rainstorm rolls in, too warm for snow or sleet but too cold to be out walking in. p_l and r_c0 shelter in their newly found refuge."
                 ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
                 "exp_gained": 25,
                 "relationship_changes": [
                     {
@@ -3254,12 +3235,12 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
+                "outcome_art": "cat_sprites/gen_train_trainingsuccess_Ap",
                 "strings": [
-                    "Checking the new tunnels is cold hard work. Digging in leaf-bare is no fun, whether it's snow, soil, or plant debris, and all of them clog the entrance in a soggy cold mess. But p_l and r_c1 persist, and when they return to camp, p_l makes sure to tell r_c1 {PRONOUN/r_c1/subject}{VERB/r_c1/'ve/'s} done a good day's work and to take {PRONOUN/r_c1/poss} pick from the fresh-kill pile."
+                    "Checking the new tunnels is cold hard work. Digging in leaf-bare is no fun, whether it's snow, soil, or plant debris, and all of them clog the entrance in a soggy cold mess. But p_l and r_c0 persist, and when they return to camp, p_l makes sure to tell r_c0 {PRONOUN/r_c0/subject}{VERB/r_c0/'ve/'s} done a good day's work and to take {PRONOUN/r_c0/poss} pick from the fresh-kill pile."
                 ],
                 "involved_cats": {
-                    "r_c1": {
+                    "r_c0": {
                         "status": [
                             "apprentice"
                         ]
@@ -3272,7 +3253,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3286,7 +3267,7 @@
                     },
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3305,12 +3286,12 @@
             },
             {
                 "frequency": 2,
-                "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
+                "outcome_art": "backgrounds/gen_dirttunnel",
                 "strings": [
-                    "The tunnels prove to be a new entrance to a set of tunnels c_n already uses. This could be helpful in the future, c_n can always use another point on their network p_l makes sure to quiz r_c1 on how to find it again, teaching {PRONOUN/r_c1/object} the way to mark the location."
+                    "The tunnels prove to be a new entrance to a set of tunnels c_n already uses. This could be helpful in the future, c_n can always use another point on their network p_l makes sure to quiz r_c0 on how to find it again, teaching {PRONOUN/r_c0/object} the way to mark the location."
                 ],
                 "involved_cats": {
-                    "r_c1": {
+                    "r_c0": {
                         "status": [
                             "apprentice"
                         ]
@@ -3320,7 +3301,7 @@
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3339,7 +3320,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3355,22 +3336,15 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
+                "outcome_art": "cat_sprites/gen_mentorandapp_WrAp",
                 "strings": [
-                    "This is worth diverting the patrol for. c_n can always send out another border patrol, but if they lose this discovery (easy to do without a marked path if it snows again soon), the border region doesn't get any safer. The more known, checked, secure refuges near the border, the better, p_l reminds r_c1."
+                    "This is worth diverting the patrol for. c_n can always send out another border patrol, but if they lose this discovery (easy to do without a marked path if it snows again soon), the border region doesn't get any safer. The more known, checked, secure refuges near the border, the better, p_l reminds r_c0."
                 ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
                 "exp_gained": 25,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3389,7 +3363,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3405,22 +3379,24 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
+                "outcome_art": "cat_sprites/gen_hunt_burrow_snow_Wr",
                 "strings": [
-                    "Wait, what? How did r_c1 miss that, {PRONOUN/r_c1/subject} padded right past it! p_l shows {PRONOUN/r_c1/object} the signs {PRONOUN/p_l/subject} spotted, the freshly overturned earth, the dirty blobs of snow. It's a good lesson, but it's still p_l's discovery, not r_c1's, and the younger cat is clearly jealous."
+                    "Wait, what? How did r_c0 miss that, {PRONOUN/r_c0/subject} padded right past it! p_l shows {PRONOUN/r_c0/object} the signs {PRONOUN/p_l/subject} spotted, the freshly overturned earth, the dirty blobs of snow. It's a good lesson, but it's still p_l's discovery, not r_c0's, and the younger cat is clearly jealous."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "p_l": {
+                        "stat": {
+                            "skill": [
+                                "SENSE,1"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 25,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3439,7 +3415,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3455,7 +3431,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3463,7 +3439,7 @@
                         ],
                         "amount": -10,
                         "log": {
-                            "cats_from": "cat_from was jealous that cat_to discovered a new set of tunnels instead of {PRONOUN/cat_from/object}."
+                            "cats_from": "cat_from was jealous of cat_to's uncanny observation skills."
                         }
                     },
                     {
@@ -3488,20 +3464,34 @@
                 "frequency": 4,
                 "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
                 "strings": [
-                    "Careful, p_l warns. But {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} need to warn r_c1, r_c1 takes safety seriously. {PRONOUN/r_c1/subject/CAP} {VERB/r_c1/want/wants} to know how p_l spotted this new burrow, what makes p_l think that there's nothing dangerous inside, how to check without running face first into a badger. p_l appreciates r_c1's caution."
+                    "Careful, p_l warns. But {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} need to warn r_c0, r_c0 takes safety seriously. {PRONOUN/r_c0/subject/CAP} {VERB/r_c0/want/wants} to know how p_l spotted this new burrow, what makes p_l think that there's nothing dangerous inside, how to check without running face first into a badger. p_l appreciates r_c0's caution."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "r_c0": {
+                        "stat": {
+                            "trait": [
+                                "calm",
+                                "careful",
+                                "cold",
+                                "compassionate",
+                                "faithful",
+                                "gloomy",
+                                "grumpy",
+                                "loyal",
+                                "nervous",
+                                "responsible",
+                                "strict",
+                                "thoughtful",
+                                "wise"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 30,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3513,7 +3503,7 @@
                         ],
                         "amount": 10,
                         "log": {
-                            "cats_from": "cat_from enjoyed teaching cat_to about how to check the safety of new tunnels and appreciated cat_to's concern for safety."
+                            "cats_from": "cat_from enjoyed teaching cat_to about tunnels and admired {PRONOUN/cat_to/poss} concern for safety."
                         }
                     },
                     {
@@ -3521,7 +3511,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3530,131 +3520,43 @@
                         ],
                         "amount": 15,
                         "log": {
-                            "cats_from": "cat_from learned how to check the safety of new tunnels from cat_to."
+                            "cats_from": "cat_from learned how safely check tunnels from cat_to."
                         }
                     }
                 ]
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
+                "outcome_art": "cat_sprites/gen_train_talking_WrAp",
                 "strings": [
-                    "Careful, p_l warns. But {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} need to warn r_c1, r_c1 takes safety seriously. What if someone got hurt? {PRONOUN/r_c1/subject/CAP} {VERB/r_c1/want/wants} to know how p_l spotted this new burrow, what makes p_l think that there's nothing dangerous inside, how to check without running face first into a badger. p_l appreciates r_c1's selflessness."
+                    "Careful, p_l warns, ready to yank r_c0 back by the tail. But r_c0, while frighteningly keen on attacking a thankfully imaginary badger hiding in the hole, is easily redirected into a good teaching conversation about how a good warrior goes about that without getting mauled in return."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "r_c0": {
+                        "stat": {
+                            "trait": [
+                                "-calm",
+                                "-careful",
+                                "-cold",
+                                "-compassionate",
+                                "-faithful",
+                                "-gloomy",
+                                "-grumpy",
+                                "-loyal",
+                                "-nervous",
+                                "-responsible",
+                                "-strict",
+                                "-thoughtful",
+                                "-wise"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 30,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
-                        ],
-                        "cats_from": [
-                            "p_l"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "comfort",
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from enjoyed teaching cat_to about how to check the safety of new tunnels and appreciated cat_to's concern for other cats."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "r_c1"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from learned how to check the safety of new tunnels from cat_to."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "cat_sprites/pln_bord_tunnel_Wr",
-                "strings": [
-                    "Careful, p_l warns. But {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} need to warn r_c1, burrow investigation is serious. {PRONOUN/r_c1/subject/CAP} {VERB/r_c1/want/wants} to know how p_l spotted this new burrow, what makes p_l think that there's nothing dangerous inside, how to check without running face first into a badger. p_l appreciates r_c1's focus."
-                ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
-                "exp_gained": 30,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "r_c1"
-                        ],
-                        "cats_from": [
-                            "p_l"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "comfort",
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from enjoyed teaching cat_to about how to check the safety of new tunnels and appreciated cat_to's attention to detail."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "r_c1"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from learned how to check the safety of new tunnels from cat_to."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "cat_sprites/gen_train_talking_WrAp.png",
-                "strings": [
-                    "Careful, p_l warns, ready to yank r_c1 back by the tail. But r_c1, while frighteningly keen on attacking a thankfully imaginary badger hiding in the hole, is easily redirected into a good teaching conversation about how a good warrior does that without getting mauled in return."
-                ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
-                "exp_gained": 30,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3666,7 +3568,7 @@
                         ],
                         "amount": 10,
                         "log": {
-                            "cats_from": "cat_from enjoyed teaching cat_to about how to check the safety of new tunnels and was amused by cat_to's zeal."
+                            "cats_from": "cat_from enjoyed teaching cat_to about how to check the safety of new tunnels and was amused by {PRONOUN/cat_to/poss} zeal."
                         }
                     },
                     {
@@ -3674,7 +3576,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3683,7 +3585,7 @@
                         ],
                         "amount": 15,
                         "log": {
-                            "cats_from": "cat_from learned how to check the safety of new tunnels from cat_to."
+                            "cats_from": "cat_from learned how safely check tunnels from cat_to."
                         }
                     }
                 ]
@@ -3692,17 +3594,10 @@
         "fail_outcomes": [
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/gen_hunt_LB_snowstorm_Wr",
+                "outcome_art": "cat_sprites/gen_LB_pawsdiggingsnow_Ap",
                 "strings": [
-                    "Checking the new tunnels is cold hard work. Digging in leaf-bare is no fun, whether it's snow, soil, or plant debris, and all of them clog the entrance in a soggy cold mess. p_l gives up when {PRONOUN/p_l/subject} {VERB/p_l/see/sees} r_c1 starting to shiver and takes the younger cat back to camp before the cold starts to truly bite."
+                    "Checking the new tunnels is cold hard work. Digging in leaf-bare is no fun, whether it's snow, soil, or plant debris, and all of them clog the entrance in a soggy cold mess. p_l gives up when {PRONOUN/p_l/subject} {VERB/p_l/see/sees} r_c0 starting to shiver and takes the younger cat back to camp before the cold starts to truly bite."
                 ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
                 "exp_gained": 0,
                 "relationship_changes": [
                     {
@@ -3710,7 +3605,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3725,17 +3620,10 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/gen_hunt_LB_snowstorm_Wr",
+                "outcome_art": "cat_sprites/gen_LB_pawsdiggingsnow_Ap",
                 "strings": [
-                    "Checking the new tunnels is cold hard work. Digging in leaf-bare is no fun, whether it's snow, soil, or plant debris, and all of them clog the entrance in a soggy cold mess. They clear the shallow hideaway, but by the time they return to camp, p_l is shivering and r_c1 can't feel {PRONOUN/r_c1/poss} paws anymore."
+                    "Checking the new tunnels is cold hard work. Digging in leaf-bare is no fun, whether it's snow, soil, or plant debris, and all of them clog the entrance in a soggy cold mess. They clear the shallow hideaway, but by the time they return to camp, p_l is shivering and r_c0 can't feel {PRONOUN/r_c0/poss} paws anymore."
                 ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
                 "exp_gained": 0,
                 "relationship_changes": [
                     {
@@ -3743,14 +3631,14 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
                             "trust",
                             "respect"
                         ],
-                        "amount": -5,
+                        "amount": -10,
                         "log": {
                             "cats_from": "cat_from wished cat_to had canceled their patrol before both of them started shivering in the cold."
                         }
@@ -3769,7 +3657,7 @@
                     },
                     {
                         "cats": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "condition": [
                             "frostbite"
@@ -3785,7 +3673,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/gen_hunt_LB_snowstorm_Wr",
+                "outcome_art": "cat_sprites/gen_LB_snowpatrol_ApWr",
                 "strings": [
                     "It's a good thing p_l spotted the entrance, but a bad, <i>bad</i> day to be out in the borderlands. The weather closes in, and though both cats huddle close, with just the two of them neither escapes the bite of the wind, even if the sleet can't touch them."
                 ],
@@ -3796,7 +3684,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": true,
                         "values": [
@@ -3815,7 +3703,7 @@
                             "patrol_cats"
                         ],
                         "condition": [
-                            "dangerously_cold"
+                            "cold_injury"
                         ],
                         "scar_history": "A snowstorm struck while m_c was out patrolling in leaf-bare, and frostbite left its mark on m_c.",
                         "death_history": "While sheltering from a snowstorm, m_c caught a chill that eventually killed {PRONOUN/m_c/object}."
@@ -3826,20 +3714,31 @@
                 "frequency": 4,
                 "outcome_art": "animals/gen_scarybadger",
                 "strings": [
-                    "Darting over to p_l's side, r_c1 shoves in front of {PRONOUN/p_l/object}, determined to be the first into the new burrow. The badger inside is not pleased to meet {PRONOUN/r_c1/object}, and it's only p_l's lightning fast reflexes that haul r_c1 out by the scruff fast enough. What was r_c1 thinking? <i>{VERB/r_c1/Were/Was} {PRONOUN/r_c1/subject} even thinking at all?</i>"
+                    "Darting over to p_l's side, r_c0 shoves in front of {PRONOUN/p_l/object}, determined to be the first into the new burrow. The badger inside is not pleased to meet {PRONOUN/r_c0/object}, and it's only p_l's lightning fast reflexes that haul r_c0 out by the scruff fast enough. What was r_c0 thinking? <i>{VERB/r_c0/Were/Was} {PRONOUN/r_c0/subject} even thinking at all?</i>"
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "r_c0": {
+                        "stat": {
+                            "trait": [
+                                "adventurous",
+                                "bold",
+                                "childish",
+                                "competitive",
+                                "confident",
+                                "daring",
+                                "fierce",
+                                "flamboyant",
+                                "rebellious",
+                                "troublesome"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 0,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3859,7 +3758,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3868,39 +3767,7 @@
                         ],
                         "amount": 20,
                         "log": {
-                            "cats_from": "cat_from was rescued from a badger by cat_to after irresponsibly sticking {PRONOUN/cat_from/poss} muzzle in a badger sett."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "r_c1"
-                        ],
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to rushed into a burrow irresponsibly and was almost mauled by a badger."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to saved r_c1 from a badger on patrol."
+                            "cats_from": "cat_from was rescued by cat_to after irresponsibly sticking {PRONOUN/cat_from/poss} muzzle in a badger sett."
                         }
                     }
                 ]
@@ -3909,20 +3776,31 @@
                 "frequency": 4,
                 "outcome_art": "animals/gen_scarybadger",
                 "strings": [
-                    "Darting over to p_l's side, r_c1 shoves in front of {PRONOUN/p_l/object}, determined to be the first into the new burrow. The badger inside is not pleased to meet {PRONOUN/r_c1/object}, and it's only p_l's lightning fast reflexes that haul r_c1 out before it can cuff r_c1 about too badly. p_l berates r_c1 all the way back to camp and into the medicine den."
+                    "Darting over to p_l's side, r_c0 shoves in front of {PRONOUN/p_l/object}, determined to be the first into the new burrow. The badger inside is not pleased to meet {PRONOUN/r_c0/object}, and it's only p_l's lightning fast reflexes that haul r_c0 out before it can cuff r_c0 about too badly. p_l berates r_c0 all the way back to camp and into the medicine den."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "r_c0": {
+                        "stat": {
+                            "trait": [
+                                "adventurous",
+                                "bold",
+                                "childish",
+                                "competitive",
+                                "confident",
+                                "daring",
+                                "fierce",
+                                "flamboyant",
+                                "rebellious",
+                                "troublesome"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 0,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -3942,7 +3820,7 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
@@ -3951,12 +3829,12 @@
                         ],
                         "amount": 20,
                         "log": {
-                            "cats_from": "cat_from was rescued from a badger by cat_to after irresponsibly sticking {PRONOUN/cat_from/poss} muzzle in a badger sett."
+                            "cats_from": "cat_from was rescued by cat_to after irresponsibly sticking {PRONOUN/cat_from/poss} muzzle in a badger sett."
                         }
                     },
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "some_clan"
@@ -3983,39 +3861,25 @@
                         ],
                         "amount": 5,
                         "log": {
-                            "cats_from": "cat_from heard that cat_to saved r_c1 from a badger on patrol."
+                            "cats_from": "cat_from heard that cat_to saved r_c0 from a badger on patrol."
                         }
                     }
                 ],
                 "condition": [
                     {
                         "cats": [
-                            "s_c0"
+                            "r_c0"
                         ],
                         "condition": [
                             "claw_wound",
-                            "torn_ear",
-                            "scrapes",
-                            "shock"
+                            "torn_ear"
                         ],
                         "scar_history": "m_c was injured after disturbing a badger in its sett.",
                         "death_history": "m_c died of injuries inflicted by a badger."
                     },
                     {
                         "cats": [
-                            "s_c0"
-                        ],
-                        "condition": [
-                            "torn_ear",
-                            "scrapes",
-                            "shock"
-                        ],
-                        "scar_history": "m_c was injured after disturbing a badger in its sett.",
-                        "death_history": "m_c died of injuries inflicted by a badger."
-                    },
-                    {
-                        "cats": [
-                            "s_c0"
+                            "r_c0"
                         ],
                         "condition": [
                             "scrapes",
@@ -4023,50 +3887,6 @@
                         ],
                         "scar_history": "m_c was injured after disturbing a badger in its sett.",
                         "death_history": "m_c died of injuries inflicted by a badger."
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "animals/gen_scarybadger",
-                "strings": [
-                    "Darting over to p_l's side, r_c1 shoves in front of {PRONOUN/p_l/object}, determined to be the first into the new burrow. The badger inside is not pleased to meet {PRONOUN/r_c1/object}, and p_l can't get to r_c1 in time."
-                ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_from": [
-                            "clan",
-                            "low_social",
-                            "low_stable"
-                        ],
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "like",
-                            "trust"
-                        ],
-                        "amount": -10,
-                        "log": {
-                            "cats_from": "cat_from privately suspected cat_to could have done more to save r_c1's life."
-                        }
-                    }
-                ],
-                "death": [
-                    {
-                        "cats": [
-                            "r_c1"
-                        ],
-                        "history": "This cat was killed after an unfortunate meeting with a badger."
                     }
                 ]
             },
@@ -4075,13 +3895,20 @@
                 "outcome_art": "cat_sprites/gen_dead_Wr_EXPLICIT",
                 "outcome_art_clean": "cat_sprites/gen_train_soloapp_Ap",
                 "strings": [
-                    "Careful, p_l warns. r_c1 sneers at {PRONOUN/p_l/object} and bounds forward to check out the new discovery, crawling into the hole. p_l is too far away to do anything when the wolverine inside kills {PRONOUN/r_c1/object}."
+                    "Careful, p_l warns. r_c0 sneers at {PRONOUN/p_l/object} and bounds forward to check out the new discovery, crawling into the hole. p_l isn't fast enough to save {PRONOUN/r_c0/object} from the wolverine inside."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "r_c0": {
+                        "stat": {
+                            "trait": [
+                                "adventurous",
+                                "childish",
+                                "competitive",
+                                "daring",
+                                "rebellious",
+                                "troublesome"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 30,
@@ -4102,14 +3929,14 @@
                         ],
                         "amount": -10,
                         "log": {
-                            "cats_from": "cat_from privately suspected cat_to could have done more to save r_c1's life."
+                            "cats_from": "cat_from privately suspected cat_to could have done more to save r_c0's life."
                         }
                     }
                 ],
                 "death": [
                     {
                         "cats": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "history": "m_c was killed after an unfortunate meeting with a wolverine."
                     }
@@ -4119,20 +3946,17 @@
                 "frequency": 4,
                 "outcome_art": "cat_sprites/gen_train_trainingfail_Ap",
                 "strings": [
-                    "s_c0 rushes into the tunnels with a gleeful meow! A new place to explore and discover! {PRONOUN/s_c0/subject/CAP}{VERB/s_c0/'re/'s} brought up short when the tunnel abruptly ends. It seems this tunnel leads to nothing but a dead end only a few fox-lengths from the entrance."
+                    "r_c0 rushes into the tunnels with a gleeful meow! A new place to explore and discover! {PRONOUN/r_c0/subject/CAP}{VERB/r_c0/'re/'s} brought up short when the tunnel abruptly ends, and p_l catches up with {PRONOUN/r_c0/poss} to deliver a righteous scolding."
                 ],
                 "involved_cats": {
-                    "s_c0": {
+                    "r_c0": {
                         "stat": {
                             "trait": [
                                 "childish",
                                 "playful",
                                 "adventurous"
                             ]
-                        },
-                        "prior_abbreviation": [
-                            "r_c1"
-                        ]
+                        }
                     }
                 },
                 "exp_gained": 0,
@@ -4159,20 +3983,13 @@
                 "frequency": 4,
                 "outcome_art": "animals/gen_scarybadger",
                 "strings": [
-                    "As p_l investigates the new tunnel, its owner comes snuffling through the grass. r_c1 calls out, but p_l has {PRONOUN/p_l/poss} head down the burrow, and r_c1 runs in instead, distracting the badger, jumping on its back with claws stretched out. It saves p_l's life. It costs r_c1 {PRONOUN/r_c1/inposs}."
+                    "As p_l investigates the new tunnel, its owner comes snuffling through the grass. r_c0 calls out, but p_l has {PRONOUN/p_l/poss} head down the burrow, and r_c0 runs instead, distracting the badger, jumping on its back with claws stretched out. It saves p_l's life. It costs r_c0 {PRONOUN/r_c0/inposs}."
                 ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
                 "exp_gained": 0,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "cats_from": [
                             "p_l"
@@ -4204,34 +4021,21 @@
                         ],
                         "amount": -10,
                         "log": {
-                            "cats_from": "cat_from privately suspected cat_to could have done more to save r_c1's life."
+                            "cats_from": "cat_from privately suspected cat_to could have done more to save r_c0's life."
                         }
                     }
                 ],
                 "death": [
                     {
                         "cats": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "history": "m_c was killed saving an older warrior from a badger as an apprentice."
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "p_l"
-                        ],
-                        "condition": [
-                            "shock"
-                        ],
-                        "non_lethal": true,
-                        "scar_history": "m_c was injured after disturbing a badger in its sett.",
-                        "death_history": "m_c was killed saving an older warrior from a badger as an apprentice."
                     }
                 ]
             },
             {
-                "frequency": 1,
+                "frequency": 2,
                 "outcome_art": "animals/gen_scarybadger",
                 "strings": [
                     "The tunnels prove to be a currently in-use badger sett. The patrol quickly retreats, but not before p_l gains a nasty wound."
@@ -5004,17 +4808,27 @@
                 "frequency": 4,
                 "outcome_art": "cat_sprites/gen_train_argue_ApAp",
                 "strings": [
-                    "r_c1 claims the discovery for {PRONOUN/r_c1/self}, shoving r_c2 aside with {PRONOUN/r_c1/poss} shoulder when r_c2 comes to take a look. What a furball, r_c2 isn't staying here to be treated like this, {PRONOUN/r_c2/subject}{VERB/r_c2/'re/'s} going home!"
+                    "s_c0 claims the discovery for {PRONOUN/s_c0/self}, insisting that {PRONOUN/s_c0/subject} saw it first, and shoves s_c1 aside with {PRONOUN/s_c0/poss} shoulder when {PRONOUN/s_c1/poss} comes to take a look. What a furball! s_c1 isn't staying here to be treated like this — {PRONOUN/s_c1/subject}{VERB/s_c1/'re/'s} going home!"
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "s_c0": {
+                        "prior_abbreviation": ["any"],
+                        "stat": {
+                            "trait": [
+                                "ambitious",
+                                "arrogant",
+                                "childish",
+                                "competitive",
+                                "flamboyant",
+                                "shameless",
+                                "troublesome"
+                            ]
+                        }
                     },
-                    "r_c2": {
-                        "status": [
-                            "apprentice"
+                    "s_c1": {
+                        "prior_abbreviation": [
+                            "any",
+                            "-s_c0"
                         ]
                     }
                 },
@@ -5022,10 +4836,10 @@
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c1"
+                            "s_c0"
                         ],
                         "cats_from": [
-                            "r_c2"
+                            "s_c1"
                         ],
                         "mutual": false,
                         "values": [
@@ -5041,17 +4855,10 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/gen_bord_flashflood_Wr",
+                "outcome_art": "cat_sprites/gen_bord_flashflood_Ap",
                 "strings": [
-                    "r_c1 has found a wonderful set of tunnels, and just in time. Everyone cowers low to the ground as thunder sweeps the plains, sending the apprentices scurrying underground and impressing on them how crucial safe refuge is while sleet pelts down outside."
+                    "r_c0 has found a wonderful set of tunnels, and just in time. Everyone cowers low to the ground as thunder sweeps the plains, sending the apprentices scurrying underground and impressing on them how crucial safe refuge is while sleet pelts down outside."
                 ],
-                "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    }
-                },
                 "exp_gained": 20,
                 "relationship_changes": [
                     {
@@ -5076,13 +4883,13 @@
                             "patrol_cats"
                         ],
                         "cats_to": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "mutual": false,
                         "values": [
                             "respect"
                         ],
-                        "amount": 15,
+                        "amount": 10,
                         "log": {
                             "cats_from": "The tunnels cat_to discovered on an all-apprentice patrol ended up saving cat_from when a snowstorm descended."
                         }
@@ -5109,7 +4916,7 @@
                             "trust",
                             "like"
                         ],
-                        "amount": 15,
+                        "amount": 10,
                         "log": {
                             "cats_from": "cat_from and cat_to found a strange metal tunnel covered in rust and dirt and had fun exploring it."
                         }
@@ -5130,7 +4937,8 @@
                         "stat": {
                             "skill": [
                                 "CLEVER,0",
-                                "CAMP,0"
+                                "CAMP,0",
+                                "SENSE,0"
                             ]
                         }
                     }
@@ -5149,7 +4957,7 @@
                             "trust",
                             "like"
                         ],
-                        "amount": 15,
+                        "amount": 10,
                         "log": {
                             "cats_from": "cat_from and cat_to discovered a Twoleg trap on patrol and had fun messing around with it."
                         }
@@ -5207,7 +5015,7 @@
                         ],
                         "amount": 15,
                         "log": {
-                            "cats_from": "cat_from assumed cat_to was being overly cautious on patrol, right up until a storm descended and cat_to's caution paid off."
+                            "cats_from": "cat_from assumed cat_to was being overly cautious on patrol, right up until a storm descended."
                         }
                     }
                 ]
@@ -5228,7 +5036,8 @@
                                 "compassionate",
                                 "charismatic",
                                 "sincere",
-                                "calm"
+                                "calm",
+                                "thoughtful"
                             ]
                         }
                     }
@@ -5275,13 +5084,20 @@
                 "frequency": 1,
                 "outcome_art": "animals/pln_prairiedog",
                 "strings": [
-                    "r_c1 sticks {PRONOUN/r_c1/poss} head into {PRONOUN/r_c1/poss} new discovery and finds a furious prairie dog. They exchange blows and chatter at each other, both escaping unscathed and irritated."
+                    "s_c0 sticks {PRONOUN/s_c0/poss} head into {PRONOUN/s_c0/poss} new discovery and finds a furious prairie dog. {PRONOUN/s_c0/subject/CAP} exchange blows and chatter at each other, both escaping unscathed and irritated."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "s_c0": {
+                        "prior_abbreviation": ["any"],
+                        "stat": {
+                            "trait": [
+                                "-careful",
+                                "-gloomy",
+                                "-nervous",
+                                "-responsible",
+                                "-wise"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 20,
@@ -5291,7 +5107,8 @@
                             "s_c0"
                         ],
                         "cats_from": [
-                            "patrol_cats"
+                            "patrol_cats",
+                            "-high_lawful"
                         ],
                         "mutual": false,
                         "values": [
@@ -5301,41 +5118,55 @@
                         "log": {
                             "cats_from": "cat_from was impressed when cat_to fought off a prairie dog while on patrol."
                         }
+                    },
+                    {
+                        "cats_to": [
+                            "s_c0"
+                        ],
+                        "cats_from": [
+                            "patrol_cats",
+                            "high_lawful"
+                        ],
+                        "mutual": false,
+                        "values": [
+                            "respect"
+                        ],
+                        "amount": -15,
+                        "log": {
+                            "cats_from": "cat_from thought it was mouse-brained of cat_to to poke {PRONOUN/cat_to/poss} head into a strange tunnel."
+                        }
                     }
                 ]
             }
         ],
         "fail_outcomes": [
             {
-                "frequency": 4,
+                "frequency": 3,
                 "outcome_art": "cat_sprites/gen_dead_Ap_EXPLICIT",
                 "outcome_art_clean": "cat_sprites/gen_deadghost_ApSc",
                 "strings": [
-                    "The apprentices gather round the tunnel, investigating. They defer to s_c0 over whether the tunnel's safe. When s_c0 nods, r_c2 scrambles inside — but inside lurks a sleepy wolverine."
+                    "The apprentices gather round the tunnel, investigating. They defer to p_l over whether the tunnel's safe. When p_l nods, r_c1 scrambles into it—but inside lurks a sleepy wolverine."
                 ],
                 "involved_cats": {
-                    "r_c2": {
-                        "status": [
-                            "apprentice"
-                        ]
-                    },
-                    "s_c0": {
+                    "p_l": {
                         "stat": {
                             "skill": [
-                                "CLEVER,0",
-                                "CAMP,0"
+                                "-CLEVER,3",
+                                "-CAMP,3",
+                                "-SENSE,3"
+                            ],
+                            "trait": [
+                                "-careful",
+                                "-wise"
                             ]
-                        },
-                        "prior_abbreviation": [
-                            "r_c1"
-                        ]
+                        }
                     }
                 },
-                "exp_gained": 20,
+                "exp_gained": 0,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "s_c0"
+                            "p_l"
                         ],
                         "cats_from": [
                             "patrol_cats"
@@ -5346,7 +5177,7 @@
                         ],
                         "amount": -15,
                         "log": {
-                            "cats_from": "cat_to wrongly identified a tunnel as safe, and r_c2 was killed by a wolverine as a result."
+                            "cats_from": "cat_to wrongly identified a tunnel as safe, and r_c1 was killed by a wolverine as a result."
                         }
                     },
                     {
@@ -5364,15 +5195,14 @@
                         ],
                         "amount": -10,
                         "log": {
-                            "cats_from": "cat_from believed cat_to's negligence on patrol was responsible for r_c2's death."
+                            "cats_from": "cat_from believed cat_to's negligence on patrol was responsible for r_c1's death."
                         }
                     }
                 ],
                 "death": [
                     {
                         "cats": [
-                            "r_c2",
-                            "r_c2"
+                            "r_c1"
                         ],
                         "history": "m_c was killed when another apprentice made the wrong judgment call on a border patrol."
                     }
@@ -5380,26 +5210,34 @@
                 "condition": [
                     {
                         "cats": [
-                            "r_c1"
+                            "r_c0"
                         ],
                         "condition": [
-                            "constant_nightmares"
+                            "constant_nightmares",
+                            "shock"
                         ],
-                        "death_history": "m_c was killed when another apprentice made the wrong judgment call on a border patrol."
+                        "non_lethal": true
                     }
                 ]
             },
             {
-                "frequency": 2,
+                "frequency": 4,
                 "outcome_art": "animals/pln_prairiedog",
                 "strings": [
-                    "r_c1 sticks {PRONOUN/r_c1/poss} head into {PRONOUN/r_c1/poss} new discovery and finds a furious prairie dog. It delivers a stinging lesson about putting one's head into random holes in the ground."
+                    "s_c0 sticks {PRONOUN/s_c0/poss} head into {PRONOUN/s_c0/poss} new discovery and finds a furious prairie dog. It delivers a stinging lesson about putting one's head into random holes in the ground."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "s_c0": {
+                        "prior_abbreviation": ["any"],
+                        "stat": {
+                            "trait": [
+                                "-careful",
+                                "-gloomy",
+                                "-nervous",
+                                "-responsible",
+                                "-wise"
+                            ]
+                        }
                     }
                 },
                 "exp_gained": 0,
@@ -5424,17 +5262,7 @@
                 "condition": [
                     {
                         "cats": [
-                            "r_c1"
-                        ],
-                        "condition": [
-                            "bruises"
-                        ],
-                        "scar_history": "m_c was injured after disturbing a wrathful prairie dog.",
-                        "death_history": "m_c died of injuries inflicted by a prairie dog."
-                    },
-                    {
-                        "cats": [
-                            "r_c1"
+                            "s_c0"
                         ],
                         "condition": [
                             "torn_ear"
@@ -5444,7 +5272,7 @@
                     },
                     {
                         "cats": [
-                            "r_c1"
+                            "s_c0"
                         ],
                         "condition": [
                             "claw_wound"
@@ -5458,23 +5286,22 @@
                 ]
             },
             {
-                "frequency": 2,
-                "outcome_art": "cat_sprites/pln_hunt_gonetwolegtrap1_Ap",
+                "frequency": 3,
+                "outcome_art": "cat_sprites/pln_hunt_gonetwolegtrap1_snow_Ap",
                 "strings": [
-                    "This burrow is weird. r_c1's never seen a tunnel with straight walls, or metal ones, for that matter. But c_n can always benefit from knowing about new tunnels, so {PRONOUN/r_c1/subject} {VERB/r_c1/creep/creeps} in. The trap door slams shut behind {PRONOUN/r_c1/object}."
+                    "This burrow is weird. s_c0's never seen a tunnel with straight walls, or metal ones, for that matter. But c_n can always benefit from knowing about new tunnels, so {PRONOUN/s_c0/subject} {VERB/s_c0/creep/creeps} in. The trap door slams shut behind {PRONOUN/s_c0/object}."
                 ],
                 "involved_cats": {
-                    "r_c1": {
-                        "status": [
-                            "apprentice"
-                        ]
+                    "s_c0": {
+                        "prior_abbreviation": ["any"]
                     }
                 },
                 "exp_gained": 0,
                 "condition": [
                     {
                         "cats": [
-                            "patrol_cats"
+                            "patrol_cats",
+                            "-high_stable"
                         ],
                         "condition": [
                             "shock"
@@ -5485,22 +5312,23 @@
                 "lost": [
                     {
                         "cats": [
-                            "r_c1"
+                            "s_c0"
                         ]
                     }
                 ]
             },
             {
                 "frequency": 2,
-                "outcome_art": "cat_sprites/pln_hunt_gonetwolegtrap1_Ap",
+                "outcome_art": "cat_sprites/pln_hunt_gonetwolegtrap1_snow_Ap",
                 "strings": [
-                    "The apprentices gather round the weird dead-ended metal tunnel, poking at its rusty sides, clearing away the soil piled on its roof, crawling in to claw at the back. The trap shuts with a violent snap."
+                    "The apprentices gather round the weird dead-ended metal tunnel, poking at its rusty sides, clearing away the snow piled on its roof, crawling in to claw at the back. The trap shuts with a violent snap."
                 ],
-                "exp_gained": 20,
+                "exp_gained": 0,
                 "condition": [
                     {
                         "cats": [
-                            "patrol_cats"
+                            "patrol_cats",
+                            "-high_stable"
                         ],
                         "condition": [
                             "shock"
@@ -5518,9 +5346,10 @@
             },
             {
                 "frequency": 2,
-                "outcome_art": "cat_sprites/gen_train_trainingsuccess_Ap",
+                "outcome_art": "cat_sprites/cat_sprites/gen_hunt_burrow_snow_Ap",
                 "strings": [
-                    "s_c0 bounds forward to the entrance, tail lashing excitedly. There's a shriek, and something pulls {PRONOUN/s_c0/subject} in."
+                    "s_c0 bounds forward to the entrance, tail lashing excitedly. There's a shriek, and something pulls {PRONOUN/s_c0/subject} in.",
+                    "s_c0 rushes into the tunnels with a gleeful meow! A new place to explore and discover! The wolverine inside is less pleased to have company."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -5530,9 +5359,8 @@
                         "stat": {
                             "trait": [
                                 "adventurous",
-                                "rebellious",
                                 "daring",
-                                "bold",
+                                "oblivious",
                                 "childish",
                                 "playful"
                             ]
@@ -5545,86 +5373,46 @@
                         "cats": [
                             "s_c0"
                         ],
-                        "history": "This cat was killed as an apprentice, patrolling the border and investigating things {PRONOUN/m_c/subject} shouldn't have."
+                        "history": "This cat was killed as an apprentice, patrolling the border and investigating things {PRONOUN/m_c/subject} shouldn't have.",
+                        "body": false
+                    }
+                ]
+            },
+            {
+                "frequency": 3,
+                "outcome_art": "cat_sprites/gen_LB_snowpatrol_ApAp",
+                "strings": [
+                    "Snow half-blocks the entrance. Ugh. With no one wanting to get their paws chilled digging it out, the patrol continues on. Thunder rumbles threateningly overhead. Sleet and hail await them. The apprentices are found in a huddled, soaked, frostbitten ball of misery."
+                ],
+                "exp_gained": 0,
+                "condition": [
+                    {
+                        "cats": [
+                            "some_patrol"
+                        ],
+                        "condition": [
+                            "shock",
+                            "constant_nightmares"
+                        ],
+                        "non_lethal": true
+                    },
+                    {
+                        "cats": [
+                            "patrol_cats"
+                        ],
+                        "condition": [
+                            "cold_injury"
+                        ],
+                        "scar_history": "m_c was frostbitten after getting caught in a sleet storm while out on an all-apprentice patrol.",
+                        "death_history": "m_c died from frostbite after getting caught in a sleet storm while out on an all-apprentice patrol."
                     }
                 ]
             },
             {
                 "frequency": 2,
-                "outcome_art": "cat_sprites/gen_dead_Ap_EXPLICIT",
-                "outcome_art_clean": "cat_sprites/gen_deadghost_ApSc",
+                "outcome_art": "cat_sprites/gen_LB_deadsnowstorm_Ap",
                 "strings": [
-                    "s_c0 rushes into the tunnels with a gleeful meow! A new place to explore and discover! The wolverine inside is less pleased to have company."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "trait": [
-                                "childish",
-                                "playful",
-                                "adventurous"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 0,
-                "death": [
-                    {
-                        "cats": [
-                            "s_c0"
-                        ],
-                        "history": "This cat was killed after an unfortunate meeting with a wolverine."
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "cat_sprites/gen_train_soggykittymad_Ap",
-                "strings": [
-                    "Snow half-blocks the entrance. Ugh. With no one wanting to get their paws chilled digging it out, the patrol continues on. Thunder rumbles threateningly overhead. Sleet and hail await them. The apprentices are found in a huddled, soaked, frostbitten ball of misery, and not all of them can be revived back at camp."
-                ],
-                "exp_gained": 0,
-                "death": [
-                    {
-                        "cats": [
-                            "some_patrol"
-                        ],
-                        "history": "m_c was killed after {PRONOUN/m_c/subject} went on a border patrol with {PRONOUN/m_c/poss} friends and got caught in a sleet storm."
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "patrol_cats"
-                        ],
-                        "condition": [
-                            "shock",
-                            "constant_nightmares"
-                        ],
-                        "non_lethal": true,
-                        "scar_history": "m_c was frostbitten after going out with a group of friends as apprentices and getting caught in a sleet storm.",
-                        "death_history": "m_c was killed after {PRONOUN/m_c/subject} went on a border patrol with {PRONOUN/m_c/poss} friends and got caught in a sleet storm."
-                    },
-                    {
-                        "cats": [
-                            "patrol_cats"
-                        ],
-                        "condition": [
-                            "cold_injury"
-                        ],
-                        "scar_history": "m_c was frostbitten after going out with a group of friends as apprentices and getting caught in a sleet storm.",
-                        "death_history": "m_c was killed after {PRONOUN/m_c/subject} went on a border patrol with {PRONOUN/m_c/poss} friends and got caught in a sleet storm."
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "cat_sprites/gen_bord_flashflood_Wr",
-                "strings": [
-                    "Snow half-blocks the entrance. No one wanting to get their paws chilled digging it out, so the patrol continues on. Thunder rumbles threateningly overhead. Sleet and hail await them. The apprentices are found in a huddled, soaked, frostbitten ball of misery. Their bodies are all cold."
+                    "Snow half-blocks the entrance. With no one wanting to get their paws chilled digging it out, the patrol continues on. Thunder rumbles threateningly overhead. Sleet and hail await them. The apprentices are found in a huddled, soaked, frostbitten ball of misery. Their bodies are all cold."
                 ],
                 "exp_gained": 0,
                 "death": [
@@ -5632,38 +5420,7 @@
                         "cats": [
                             "patrol_cats"
                         ],
-                        "history": "This cat was killed as an apprentice, after {PRONOUN/m_c/subject} went on a border patrol with {PRONOUN/m_c/poss} friends and got caught in a sleetstorm."
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "cat_sprites/gen_train_soggykittymad_Ap",
-                "strings": [
-                    "Snow half-blocks the entrance. Ugh. With no one wanting to get their paws chilled digging it out, the patrol continues on, as overhead thunder rumbles threateningly. Sleet and hail await them. The apprentices are found in a huddled, soaked, frostbitten ball of misery."
-                ],
-                "exp_gained": 0,
-                "condition": [
-                    {
-                        "cats": [
-                            "patrol_cats"
-                        ],
-                        "condition": [
-                            "shock",
-                            "constant_nightmares"
-                        ],
-                        "scar_history": "m_c was frostbitten after going out with a group of friends as apprentices and getting caught in a sleet storm.",
-                        "death_history": "m_c was killed after {PRONOUN/m_c/subject} went on a border patrol with {PRONOUN/m_c/poss} friends and got caught in a sleet storm."
-                    },
-                    {
-                        "cats": [
-                            "patrol_cats"
-                        ],
-                        "condition": [
-                            "cold_injury"
-                        ],
-                        "scar_history": "m_c was frostbitten after going out with a group of friends as apprentices and getting caught in a sleet storm.",
-                        "death_history": "m_c was killed after {PRONOUN/m_c/subject} went on a border patrol with {PRONOUN/m_c/poss} friends and got caught in a sleet storm."
+                        "history": "This cat and {PRONOUN/m_c/poss} fellow apprentices died in a sleetstorm while out on patrol during leafbare."
                     }
                 ]
             }

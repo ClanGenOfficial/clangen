@@ -6,7 +6,8 @@
         ],
         "frequency": 3,
         "location": [
-            "forest"
+            "forest",
+            "mountainous"
         ],
         "season": [
             "greenleaf"
@@ -28,8 +29,9 @@
         "success_outcomes": [
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_train_soggykittyhappy_Wr",
                 "strings": [
-                    "{PRONOUN/p_l/subject/CAP} {VERB/p_l/stop/stops} to swim for a few moments, and soon {VERB/p_l/feel/feels} rejuvenated, cooled, and ready to carry on marking the border."
+                    "{PRONOUN/p_l/subject/CAP} {VERB/p_l/stop/stops} to swim for a few moments, and soon {VERB/p_l/feel/feels} rejuvenated, cooled, and ready to carry on."
                 ],
                 "exp_gained": 5
             },
@@ -44,6 +46,7 @@
         "fail_outcomes": [
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_train_soggykittymad_Wr",
                 "strings": [
                     "{PRONOUN/p_l/subject/CAP} {VERB/p_l/get/gets} distracted while splashing in the water. p_l swears {PRONOUN/p_l/subject} saw a fish, but it derails {PRONOUN/p_l/poss} border patrol completely, and {PRONOUN/p_l/subject} {VERB/p_l/get/gets} nothing done."
                 ],
@@ -54,7 +57,7 @@
                             "some_clan"
                         ],
                         "cats_to": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "values": [
                             "respect"

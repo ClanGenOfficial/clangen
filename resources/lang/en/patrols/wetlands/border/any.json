@@ -18,7 +18,7 @@
             ]
         },
         "chance_of_success": 40,
-        "patrol_art": "backgrounds/gen_abandontwolegdis",
+        "patrol_art": "cat_sprites/gen_bord_rescue_Wr",
         "intro_strings": [
             "The patrol hears some odd noises coming from an abandoned Twoleg nest out in the swamp."
         ],
@@ -28,6 +28,7 @@
         "success_outcomes": [
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_happycat_Ln",
                 "strings": [
                     "It's just an odd loner singing to {PRONOUN/n_c0/self}. The patrol greets {PRONOUN/n_c0/object}, and as the loner isn't inside c_n territory, it's a polite interaction without any hostility."
                 ],
@@ -68,6 +69,7 @@
             },
             {
                 "frequency": 1,
+                "outcome_art": "cat_sprites/gen_happycat_Ln",
                 "strings": [
                     "It's just an odd loner singing to {PRONOUN/n_c0/self}. When {PRONOUN/n_c0/subject} {VERB/n_c0/see/sees} p_l, {PRONOUN/n_c0/subject} {VERB/n_c0/invite/invites} {PRONOUN/p_l/object} to sing along. Instead, p_l offers the strange, battered-looking cat an introduction to c_n. It's got to be far less lonely than {PRONOUN/n_c0/poss} current life."
                 ],
@@ -118,8 +120,9 @@
             },
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_battle_RgWr",
                 "strings": [
-                    "The patrol walks into an ambush by a group of rogues. It's only by the grace of StarClan that s_c0 is there, fighting with the courage of LionClan, the strength of TigerClan, and the dexterity of LeopardClan. Shaken but no more than bruised, the patrol manages to retreat to safety."
+                    "The patrol walks into an ambush by a group of rogues! It's only by the grace of StarClan that s_c0 is there, fighting with the courage of LionClan, the strength of TigerClan, and the dexterity of LeopardClan. Shaken but no more than bruised, the patrol manages to retreat to safety."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -191,7 +194,7 @@
                             "respect",
                             "trust"
                         ],
-                        "amount": 30,
+                        "amount": 20,
                         "log": {
                             "cats_from": "cat_to saved cat_from's life when their patrol was attacked by rogues."
                         }
@@ -221,8 +224,9 @@
                         "stat": {
                             "trait": [
                                 "careful",
-                                "insecure",
-                                "nervous"
+                                "wise",
+                                "nervous",
+                                "sincere"
                             ]
                         }
                     }
@@ -251,10 +255,18 @@
         ],
         "fail_outcomes": [
             {
+                "frequency": 3,
+                "strings": [
+                    "It's just an odd loner singing to {PRONOUN/n_c0/self}. The patrol tries to get closer, but as soon as they reveal themselves, the loner dashes away into the undergrowth."
+                ],
+                "exp_gained": 0
+            },
+            {
                 "frequency": 4,
                 "strings": [
                     "The patrol walks into an ambush by a group of rogues. Everyone is slaughtered."
                 ],
+                "tags": ["disaster"],
                 "involved_cats": {
                     "n_c0": {
                         "status": [
@@ -344,9 +356,6 @@
         "frequency": 2,
         "location": [
             "wetlands"
-        ],
-        "tags": [
-            "disaster"
         ],
         "required_cat_types": {
             "patrol_cats": [
@@ -453,13 +462,10 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 walks into an ambush by a group of rogues. It's only by the grace of StarClan that s_c0 has the fighting skill and confidence to escape, running for {PRONOUN/s_c0/poss} life."
+                    "p_l walks into an ambush by a group of rogues! It's only by the grace of StarClan that {PRONOUN/p_l/subject} has the fighting skill and confidence to escape, running for {PRONOUN/p_l/poss} life."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "skill": [
                                 "FIGHTER,3"
@@ -528,18 +534,15 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 has a bad feeling about this. And maybe {PRONOUN/s_c0/subject}{VERB/s_c0/'re/'s} being too cautious — but then {PRONOUN/s_c0/subject} {VERB/s_c0/pick/picks} up on the scent of strange cats around the Twoleg den. Forewarned, s_c0 retreats to safety."
+                    "p_l has a bad feeling about this. And maybe {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} being too cautious — but then {PRONOUN/p_l/subject} {VERB/p_l/pick/picks} up on the scent of strange cats around the Twoleg den. Forewarned, p_l retreats to safety."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "trait": [
                                 "careful",
-                                "insecure",
-                                "nervous"
+                                "nervous",
+                                "wise"
                             ]
                         }
                     }
@@ -577,12 +580,6 @@
                             "rogue"
                         ],
                         "can_create_new_cat": {}
-                    },
-                    "n_c4": {
-                        "status": [
-                            "rogue"
-                        ],
-                        "can_create_new_cat": {}
                     }
                 },
                 "exp_gained": 0,
@@ -598,8 +595,7 @@
                             "n_c0",
                             "n_c1",
                             "n_c2",
-                            "n_c3",
-                            "n_c4"
+                            "n_c3"
                         ],
                         "mutual": false,
                         "values": [
@@ -608,14 +604,14 @@
                         ],
                         "amount": -30,
                         "log": {
-                            "cats_from": "cat_to's scent was found on the bodies of cat_from's ambushed Clanmates."
+                            "cats_from": "cat_to's scent was found on the body of cat_from's ambushed Clanmate."
                         }
                     }
                 ],
                 "death": [
                     {
                         "cats": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "history": "m_c was ambushed by rogues while on a solo patrol."
                     }
@@ -626,8 +622,7 @@
                             "n_c3",
                             "n_c1",
                             "n_c4",
-                            "n_c2",
-                            "n_c0"
+                            "n_c2"
                         ]
                     }
                 ]
@@ -644,7 +639,7 @@
             "wetlands"
         ],
         "season": [
-            "leaf-bare"
+            "-leaf-bare"
         ],
         "required_cat_types": {
             "patrol_cats": [
@@ -675,47 +670,53 @@
                 ]
             },
             {
-                "frequency": 4,
+                "frequency": 2,
                 "strings": [
-                    "s_c0 scrambles back the way {PRONOUN/s_c0/subject} came and watches the swamp disappear under a flood of water. It leaves behind a changed landscape, tons of debris — and a large dead sheep. s_c0 pounces on the opportunity to scavenge."
+                    "p_l scrambles back the way {PRONOUN/p_l/subject} came and watches the swamp disappear under a flood of water. It leaves behind a changed landscape, tons of debris — and a large dead sheep. p_l pounces on the opportunity to scavenge."
                 ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "CLEVER,3"
-                            ]
-                        }
-                    }
-                },
                 "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 8,
-                        "log": {
-                            "cats_from": "cat_from was impressed cat_to used a flash flood as an opportunity to scavenge."
-                        }
-                    }
-                ],
                 "supply": [
                     {
                         "type": "freshkill",
                         "adjust": "increase_large"
                     }
                 ]
+            },
+            {
+                "frequency": 2,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
+                "strings": [
+                    "p_l ignores the sound and continues onwards until a ghostly voice orders {PRONOUN/p_l/object} to get to higher ground. {PRONOUN/p_l/subject/CAP} {VERB/p_l/bolt/bolts} across the bog as a flood from inland surges forth, but {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} to reach safety in the nick of time. If it wasn't for the warning, {PRONOUN/p_l/subject}, too, would have been devoured by the water."
+                ],
+                "involved_cats": {
+                    "p_l": {
+                        "stat": {
+                            "skill": [
+                                "STAR,0",
+                                "DARK,0",
+                                "GHOST,0"
+                            ]
+                        }
+                    }
+                },
+                "exp_gained": 20
+            },
+            {
+                "frequency": 3,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
+                "strings": [
+                    "Such an ominous roar can only mean impending danger. p_l follows {PRONOUN/p_l/subject} instincts and flees up into a tall tree, just before a flood surges from inland, swallowing the landscape below."
+                ],
+                "involved_cats": {
+                    "p_l": {
+                        "stat": {
+                            "skill": [
+                                "OMEN,0"
+                            ]
+                        }
+                    }
+                },
+                "exp_gained": 20
             },
             {
                 "frequency": 4,
@@ -736,28 +737,82 @@
                         }
                     }
                 },
-                "exp_gained": 20,
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_large"
-                    }
-                ]
+                "exp_gained": 20
             }
         ],
         "fail_outcomes": [
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l is in the middle of the bog when the flood hits {PRONOUN/p_l/object}. Freezing water rushes past and sweeps {PRONOUN/p_l/object} straight out into the churning river, under its ice."
+                    "p_l is in the middle of the bog when the flood hits {PRONOUN/p_l/object}. Freezing water rushes past and sweeps {PRONOUN/p_l/object} straight out into the churning river.",
+                    "p_l ignores the distant sound and focuses on {PRONOUN/p_l/poss} trek until {PRONOUN/p_l/subject} {VERB/p_l/realize/realizes} the sound is thundering behind {PRONOUN/p_l/object}. {PRONOUN/p_l/subject/CAP} {VERB/p_l/attempt/attempts} to flee the flood surging from inland, but {PRONOUN/p_l/poss} efforts come too late and {PRONOUN/p_l/subject} {VERB/p_l/are/is} swept away by the overgrown river."
                 ],
+                "involved_cats": {
+                    "p_l": {
+                        "stat": {
+                            "skill": [
+                                "-SWIMMING,3",
+                                "-OMEN,2"
+                            ]
+                        }
+                    }
+                },
                 "exp_gained": 0,
                 "death": [
                     {
                         "cats": [
-                            "r_c0"
+                            "p_l"
                         ],
+                        "body": false,
                         "history": "m_c was killed by a flood."
+                    }
+                ]
+            },
+            {
+                "frequency": 4,
+                "outcome_art": "cat_sprites/gen_drowning_Wr",
+                "strings": [
+                    "The sound draws near, and as it dawns on p_l that a flood is coming from inland, {PRONOUN/p_l/subject} {VERB/p_l/are/is} swept into the water. {PRONOUN/p_l/subject/CAP} {VERB/p_l/fight/fights} against the thrashing tide, managing to escape its wrath through luck alone, but it's not without its downsides — {PRONOUN/p_l/poss} body is bruised and {PRONOUN/p_l/subject} {VERB/p_l/have/has} a new, hacking cough.",
+                    "Thoughts flash in p_l's mind as the flood smashes into {PRONOUN/p_l/object}. Powered by adrenaline, {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} to swim {PRONOUN/p_l/poss} way out of the rough tide, but it's not without an aching body and a heaving, wet cough."
+                ],
+                "exp_gained": 0,
+                "condition": [
+                    {
+                        "cats": [
+                            "p_l"
+                        ],
+                        "condition": [
+                            "water_in_lungs",
+                            "bruises"
+                        ],
+                        "death_history": "m_c died from water in {PRONOUN/p_l/poss} lungs after getting swept into a flood."
+                    }
+                ]
+            },
+            {
+                "frequency": 3,
+                "outcome_art": "cat_sprites/gen_train_soggykittymad_Wr",
+                "strings": [
+                    "p_l glances back once, but chooses to continue anyways. {PRONOUN/p_l/poss/CAP} journey is cut short when a flood surges from inland and drags {PRONOUN/p_l/object} under. Water is {PRONOUN/p_l/poss} territory, and it is only through {PRONOUN/p_l/poss} skill that {PRONOUN/p_l/subject} {VERB/p_l/survive/survives} — beaten up, but alive."
+                ],
+                "exp_gained": 0,
+                "involved_cats": {
+                    "p_l": {
+                        "stat": {
+                            "skill": [
+                                "SWIMMER,0"
+                            ]
+                        }
+                    }
+                },
+                "condition": [
+                    {
+                        "cats": [
+                            "p_l"
+                        ],
+                        "condition": [
+                            "minor_injury"
+                        ]
                     }
                 ]
             }

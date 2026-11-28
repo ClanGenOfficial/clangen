@@ -8,6 +8,7 @@
         "location": [
             "beach"
         ],
+        "season": ["-leaf-bare"],
         "required_cat_types": {
             "patrol_cats": [
                 1,
@@ -15,7 +16,7 @@
             ]
         },
         "chance_of_success": 30,
-        "patrol_art": "bord_general_intro",
+        "patrol_art": "cat_sprites/gen_solo_Wr",
         "intro_strings": [
             "As p_l crosses a beach, {PRONOUN/p_l/subject} {VERB/p_l/hear/hears} a creaking, rushing sound, like a wave — but out of sync with the ocean."
         ],
@@ -25,6 +26,7 @@
         "success_outcomes": [
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
                 "strings": [
                     "p_l leaps forward, dashing to the other side of the beach and up onto the rocks. {PRONOUN/p_l/subject/CAP} {VERB/p_l/make/makes} it in time to watch the beach get lost under a tide of water from inland.",
                     "p_l's body moves before {PRONOUN/p_l/poss} mind, and {PRONOUN/p_l/subject} {VERB/p_l/race/races} towards a vantage point. {PRONOUN/p_l/poss/CAP} breath hitches as {PRONOUN/p_l/subject} {VERB/p_l/watch/watches} the beach be swallowed by flood surging in from inland, grateful for {PRONOUN/p_l/poss} instincts."
@@ -46,8 +48,9 @@
             },
             {
                 "frequency": 2,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
                 "strings": [
-                    "p_l ignores the sound and continues onwards until a ghostly voice orders {PRONOUN/p_l/object} to get to higher ground. {PRONOUN/p_l/subject/CAP} {VERB/p_l/bolt/bolts} across the beach as a flood from inland surges forth, but {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} to reach safety in the nick of time. If it wasn't for the warning, {PRONOUN/p_l/subject}, too, would have been devoured by the flood."
+                    "p_l ignores the sound and continues onwards until a ghostly voice orders {PRONOUN/p_l/object} to get to higher ground. {PRONOUN/p_l/subject/CAP} {VERB/p_l/bolt/bolts} across the beach as a flood from inland surges forth, but {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} to reach safety in the nick of time. If it wasn't for the warning, {PRONOUN/p_l/subject}, too, would have been devoured by the water."
                 ],
                 "involved_cats": {
                     "p_l": {
@@ -64,6 +67,7 @@
             },
             {
                 "frequency": 3,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
                 "strings": [
                     "Such an ominous roar can only mean impending danger. p_l follows {PRONOUN/p_l/subject} instincts and flees to higher ground, just before a flood surges from inland, swallowing the beach."
                 ],
@@ -80,6 +84,7 @@
             },
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_eek_Wr2",
                 "strings": [
                     "p_l shrieks at the strange sound, paws digging into the sand as {PRONOUN/p_l/subject} {VERB/p_l/turn/turns} and {VERB/p_l/run/runs} for home. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} proven right when the beach disappears under a flood of water from inland. {PRONOUN/p_l/poss/CAP} caution saved {PRONOUN/p_l/poss} life."
                 ],
@@ -88,6 +93,7 @@
                         "stat": {
                             "trait": [
                                 "careful",
+                                "insecure",
                                 "nervous"
                             ]
                         }
@@ -109,7 +115,7 @@
                         "stat": {
                             "skill": [
                                 "-SWIMMING,3",
-                                "-OMEN,1"
+                                "-OMEN,2"
                             ]
                         }
                     }
@@ -147,7 +153,7 @@
                 ]
             },
             {
-                "frequency": 2,
+                "frequency": 3,
                 "outcome_art": "cat_sprites/gen_train_soggykittymad_Wr",
                 "strings": [
                     "p_l glances back once, but chooses to continue anyways. {PRONOUN/p_l/poss/CAP} journey is cut short when a flood surges from inland and drags {PRONOUN/p_l/object} under. Water is {PRONOUN/p_l/poss} territory, and it is only through {PRONOUN/p_l/poss} skill that {PRONOUN/p_l/subject} {VERB/p_l/survive/survives} — beaten up, but alive."
@@ -194,7 +200,7 @@
             ]
         },
         "chance_of_success": 30,
-        "patrol_art": "nessie_INTRO",
+        "patrol_art": "bord_general_intro",
         "intro_strings": [
             "As the cats move along the shoreline, they spot something massive moving beneath the water."
         ],
