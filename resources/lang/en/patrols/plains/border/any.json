@@ -2647,7 +2647,7 @@
                                 "troublesome"
                             ],
                             "skill": [
-                                "FIGHTING,2",
+                                "FIGHTER,2",
                                 "DARK,2"
                             ]
                         }
@@ -3259,7 +3259,7 @@
                 "frequency": 4,
                 "outcome_art": "cat_sprites/gen_happycat_Wr",
                 "strings": [
-                    "r_c0 seems a little freaked out by {PRONOUN/r_c0/poss} discovery — understandable, considering {PRONOUN/r_c0/subject}{VERB/'ve/'s} fallen into it. s_c0 sings a nursery song as they dig {PRONOUN/r_c0/object} free. Dig a tunnel, dig, dig a tunnel, when you're done, you dig a bigger tunnel, dig a tunnel, dig, dig a tunnel, quick before the hyena come."
+                    "r_c0 seems a little freaked out by {PRONOUN/r_c0/poss} discovery — understandable, considering {PRONOUN/r_c0/subject}{VERB/r_c0/'ve/'s} fallen into it. s_c0 sings a nursery song as they dig {PRONOUN/r_c0/object} free. Dig a tunnel, dig, dig a tunnel, when you're done, you dig a bigger tunnel, dig a tunnel, dig, dig a tunnel, quick before the hyena come."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -4159,7 +4159,7 @@
             },
             {
                 "frequency": 4,
-                "outcome_art": "animals/gen_coyoterundanger",
+                "outcome_art": "animals/gen_coyotedanger",
                 "strings": [
                     "p_l hears the yips. The coyote has {PRONOUN/p_l/poss} scent. {PRONOUN/p_l/subject/CAP} {VERB/p_l/run/runs} as fast as {PRONOUN/p_l/subject} can. {PRONOUN/p_l/poss/CAP} life depends on it. But {PRONOUN/p_l/subject} can't run forever, and the thudding footsteps are catching up. {PRONOUN/p_l/subject/CAP} {VERB/p_l/spot/spots} a group of sleeping thunderbeasts and {VERB/p_l/dart/darts} towards them, yowling. As a thunderbeast slowly stands, the coyote turns tail and flees.",
                     "p_l hears the yips. The coyote has {PRONOUN/p_l/poss} scent. {PRONOUN/p_l/subject/CAP} {VERB/p_l/run/runs} as fast as {PRONOUN/p_l/subject} can. {PRONOUN/p_l/poss/CAP} life depends on it. But {PRONOUN/p_l/subject} can't run forever, and the thudding footsteps are catching up. {PRONOUN/p_l/subject/CAP} {VERB/p_l/spot/spots} a group of sleeping thunderbeasts and {VERB/p_l/dart/darts} towards them, yowling. p_l {VERB/p_l/watch/watches} with a new respect and fear as the thunderbeasts kill the predator with ease."

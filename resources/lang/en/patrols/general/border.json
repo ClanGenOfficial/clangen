@@ -3959,7 +3959,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "It turns out they were r_c0's own pawprints... r_c0 huffs with embarrassment, suddenly wishing {PRONOUN/r_c0/subject} {PRONOUN/r_c0/were/was} alone for this patrol."
+                    "It turns out they were r_c0's own pawprints... r_c0 huffs with embarrassment, suddenly wishing {PRONOUN/r_c0/subject} {VERB/r_c0/were/was} alone for this patrol."
                 ],
                 "exp_gained": 0,
                 "relationship_changes": [
@@ -4239,7 +4239,7 @@
             }
         },
         "chance_of_success": 10,
-        "patrol_art": "cat_sprites/gen_ambush_RgWr",
+        "patrol_art": "cat_sprites/gen_bord_twocathostile_RgRg",
         "intro_strings": [
             "As p_l is marking the border lines, a gang of rogues leap out of cover! An ambush!",
             "p_l's border marking is interrupted when a gang of rogues leap out of cover, taking {PRONOUN/p_l/object} by surprise!"
@@ -4439,7 +4439,7 @@
                 "frequency": 4,
                 "outcome_art": "cat_sprites/gen_bord_begging_Ap",
                 "strings": [
-                    "p_l immediately flattens {PRONOUN/p_l/self} to the ground in submission, imploring the rogues to spare {PRONOUN/p_l/subject}. They circle around {PRONOUN/p_l/object}, heckling {PRONOUN/p_l/object}, but p_l obviously stands no chance against them. They eventually allow {PRONOUN/p_l/object} to run back to camp with a rather disrespecful message for {PRONOUN/p_l/poss} leader."
+                    "p_l immediately flattens {PRONOUN/p_l/self} to the ground in submission, imploring the rogues to spare {PRONOUN/p_l/object}. They circle around {PRONOUN/p_l/object}, heckling {PRONOUN/p_l/object}, but p_l obviously stands no chance against them. They eventually allow {PRONOUN/p_l/object} to run back to camp with a rather disrespecful message for {PRONOUN/p_l/poss} leader."
                 ],
                 "exp_gained": 30,
                 "involved_cats": {
