@@ -114,7 +114,7 @@
                     "p_l": {
                         "stat": {
                             "skill": [
-                                "-SWIMMING,3",
+                                "-SWIMMER,3",
                                 "-OMEN,2"
                             ]
                         }

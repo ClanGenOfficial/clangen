@@ -140,7 +140,7 @@
                         ],
                         "stat": {
                             "skill": [
-                                "-RUNNING,1"
+                                "-RUNNER,1"
                             ]
                         }
                     }
