@@ -6,9 +6,6 @@ from pygame_gui.core import IContainerLikeInterface, UIElement, ObjectID
 from pygame_gui.core.gui_type_hints import RectLike, Coordinate
 from pygame_gui.core.interfaces import IUIManagerInterface, IUIElementInterface
 
-from scripts.game_input import INPUT_ACTION_PRESSED, Action, INPUT_ACTION_RELEASED
-from scripts.game_structure import game
-from scripts.game_structure.screen_settings import screen
 from scripts.ui.focus_matrix import ElementFocusMap
 
 

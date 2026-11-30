@@ -277,7 +277,6 @@ class Clan:
             ),
         )
 
-        self.instructor.dead = True
         self.instructor.dead_for = randint(20, 200)
         self.add_cat(self.instructor)
         self.all_other_clans = []
@@ -430,6 +429,11 @@ class Clan:
         starting_priority = get_config("prey.feeding.starting_priority")
         for setting in ["hunter_first", "sick_injured_first"]:
             set_clan_setting(setting, True if starting_priority == setting else False)
+
+        # mentorship
+        if not get_config("roles.receive_mentor"):
+            set_clan_setting("assign_mentors", False)
+            save_clan_settings()
 
     def add_cat(self, cat):  # cat is a 'Cat' object
         """Adds cat into the list of clan cats"""
@@ -780,7 +784,6 @@ class Clan:
                 )
             )
             # update_sprite(game.clan.instructor)
-            game.clan.instructor.dead = True
             game.clan.add_cat(game.clan.instructor)
 
         game.clan.instructor.assign_thought(CatThought.IS_GUIDE)
