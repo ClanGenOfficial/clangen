@@ -14499,7 +14499,6 @@
         "poi": {
             "category": "terrain",
             "tags": [
-                "danger:unstable",
                 "danger:fall_risk"
             ]
         },
