@@ -229,7 +229,18 @@ def _draw_sprite(
         # Add eye onto cat
         new_sprite.blit(eyes2, (0, 0))
     
+    
+    sprite_name = (
+        f"{get_spritesheet(sprites.EYE_MASK_DATA)}{'pupil'}_{cat_sprite}"
+        #f"{get_spritesheet(sprites.EYE_MASK_DATA)}{cat.pelt.eye_colour}_{cat_sprite}"
+    )
+    eyes = sprites.sprites[sprite_name].copy()
     new_sprite.blit(eyes, (0, 0))
+    
+    
+    
+    
+    
     
 
     if not scars_hidden:

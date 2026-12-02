@@ -1,0 +1,16 @@
+{
+    "YELLOW": {
+        "pupil": "#EEF9FC",
+        "upper": "#F4FBF4",
+        "lower": "#EEF9FC"
+},
+    "AMBER": {
+        "pupil": "#EEF9FC",
+        "upper": "#F4FBF4",
+        "lower": "#EEF9FC"
+},
+    "HAZEL": {
+        "pupil": "#FFFFFF",
+        "upper": "#F4FBF4",
+        "lower": "#EEF9FC"
+}
