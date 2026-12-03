@@ -1,5 +1,8 @@
 # clangen
 
+> [!NOTE]
+> The senior development team are taking some well-deserved time off from the project until January 2027. If you have an open PR, please be patient while we take a break from our usual reviewing! Happy holidays!
+
 ## On AI & LLMs
 
 > [!WARNING]
