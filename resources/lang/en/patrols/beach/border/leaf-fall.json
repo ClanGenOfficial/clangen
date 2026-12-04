@@ -49,6 +49,12 @@
                     "Watching the crab attempt to crack open a coconut, the patrol proposes a plan that's inspired by its technique. While they don't have scuttling legs or strong pinchers, the cats are able to gather rocks into a palm tree and send them crashing down onto the coconut below. A sharp crack of the shell indicates their success, and they happily feast on the fruity, fleshy innards."
                 ],
                 "exp_gained": 20,
+                "patrol_temperament": [
+                    "-bloodthirsty",
+                    "-proud",
+                    "-wary",
+                    "-stoic"
+                ],
                 "relationship_changes": [
                     {
                         "cats_from": [

@@ -18,9 +18,9 @@
             ]
         },
         "chance_of_success": 70,
-        "patrol_art": "bord_general_intro",
+        "patrol_art": "cat_sprites/gen_bord_rescue_Wr",
         "intro_strings": [
-            "The patrol hears a strange thwacking sound from the other side of a boulder. After initial confusion, the patrol realizes that it is courting season for the goats that live on the mountain. The sound must be two buck goats engaged in a fight. It must be quite the spectacle..."
+            "The patrol hears a strange thwacking sound from the other side of a boulder. After initial confusion, they realize that it is courting season for the goats that live on the mountain. The sound must be two buck goats engaged in a fight. It must be quite the spectacle..."
         ],
         "decline_strings": [
             "Fun as it may be to watch... it could also end in disaster. The patrol decides it's not worth the risk and continues on its way."
@@ -47,7 +47,7 @@
                         ],
                         "amount": 5,
                         "log": {
-                            "cats_from": "cat_from and cat_to played a silly game on patrol together."
+                            "cats_from": "cat_from and cat_to watched goat bucks on patrol together."
                         }
                     }
                 ]
@@ -55,10 +55,24 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "While the rest of the patrol is hesitant, r_c0 leaps to the top of the boulder to watch the show. {PRONOUN/r_c0/subject/CAP} {VERB/r_c0/watch/watches} with wonder as the two bucks fight. At the urging of r_c0, the rest of the patrol joins {PRONOUN/r_c0/object} in gawking at the battle."
+                    "While the rest of the patrol is hesitant, s_c0 leaps to the top of the boulder to watch the show. {PRONOUN/s_c0/subject/CAP} {VERB/s_c0/watch/watches} with wonder as the two bucks fight. At the urging of s_c0, the rest of the patrol joins {PRONOUN/s_c0/object} in gawking at the battle."
                 ],
                 "involved_cats": {
-                    "r_c0": {}
+                    "s_c0": {
+                        "prior_abbreviation": ["any"],
+                        "stat": {
+                            "trait": [
+                                "-cold",
+                                "-gloomy",
+                                "-grumpy",
+                                "-insecure",
+                                "-lonesome",
+                                "-nervous",
+                                "-responsible",
+                                "-strict"
+                            ]
+                        }
+                    }
                 },
                 "exp_gained": 10,
                 "relationship_changes": [
@@ -120,17 +134,24 @@
             {
                 "frequency": 3,
                 "strings": [
-                    "The patrol watches with glee, too distracted by the show to realize that the fighting bucks are getting dangerously close. It's too late to react before the two goats are upon them, pushing their fight right into the group of cats. The patrol tries to scramble back, but not everyone gets away unharmed."
+                    "The patrol watches with glee, too distracted by the show to realize that the fighting bucks are getting dangerously close. It's too late to react before the two goats are upon them, pushing their fight right into the group of cats. The patrol tries to scramble back, but s_c0 is knocked around by the flurry of hooves."
                 ],
                 "exp_gained": 0,
+                "involved_cats": {
+                    "s_c0": {
+                        "prior_abbreviation": ["any"]
+                    }
+                },
                 "condition": [
                     {
                         "cats": [
-                            "r_c0"
+                            "s_c0"
                         ],
                         "condition": [
                             "blunt_force_injury"
-                        ]
+                        ],
+                        "scar_history": "m_c was injured by a pair of fighting goats.",
+                        "death_history": "m_c died from injuries inflicted by a pair of fighting goats."
                     }
                 ]
             }

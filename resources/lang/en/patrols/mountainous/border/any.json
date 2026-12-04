@@ -89,7 +89,9 @@
                             "trait": [
                                 "daring",
                                 "bold",
-                                "righteous"
+                                "righteous",
+                                "compassionate",
+                                "loyal"
                             ]
                         }
                     }
@@ -136,8 +138,7 @@
                         ],
                         "stat": {
                             "skill": [
-                                "SWIMMER,3",
-                                "INSIGHTFUL,3",
+                                "SWIMMER,2",
                                 "SENSE,3",
                                 "CLEVER,3"
                             ]
@@ -188,6 +189,7 @@
             },
             {
                 "frequency": 2,
+                "tags": ["disaster"],
                 "strings": [
                     "After some consideration, the patrol finds a place to cross. As they reach about halfway across, a strong rush of water crashes over them. The current pulls them from safety and churns them with no mercy. The cats are dashed against the sharp river rocks as they feebly try to cling to whatever they can. A mountain river is no place for a cat to be, and despite their best efforts, the cold water wins a battle that was over before it started."
                 ],
@@ -197,6 +199,7 @@
                         "cats": [
                             "patrol_cats"
                         ],
+                        "body": false,
                         "history": "m_c died trying to cross a dangerous river."
                     }
                 ]
@@ -204,7 +207,7 @@
             {
                 "frequency": 2,
                 "strings": [
-                    "After some consideration the patrol finds a place to cross. As they reach about halfway across, a strong rush of water crashes over them. The current pulls them from safety and churns them with no mercy. The cats are dashed against the sharp river rocks as they feebly try to cling to whatever they can. A mountain river is no place for a cat to be, and despite their best efforts, the cold water wins a battle that was over before it started."
+                    "After some consideration, the patrol finds a place to cross. As they reach about halfway across, a strong rush of water crashes over them. The current pulls them from safety and churns them with no mercy. The cats are dashed against the sharp river rocks and only a few of them manage to cling to something to stay afloat. Those who manage to pull themselves onto dry land shakily look around for their Clanmates."
                 ],
                 "exp_gained": 0,
                 "death": [
@@ -212,6 +215,7 @@
                         "cats": [
                             "some_patrol"
                         ],
+                        "body": false,
                         "history": "m_c died trying to cross a dangerous river."
                     }
                 ]
@@ -219,7 +223,7 @@
             {
                 "frequency": 2,
                 "strings": [
-                    "After some consideration the patrol finds a place to cross. As they reach about halfway across, a strong rush of water crashes over them. The current pulls them from safety and churns them with no mercy. The cats are dashed against the sharp river rocks as they feebly try to cling to whatever they can. A mountain river is no place for a cat to be, and despite their best efforts, the cold water washes the patrol downriver and far away..."
+                    "After some consideration, the patrol finds a place to cross. As they reach about halfway across, a strong rush of water crashes over them. The current pulls them from safety and churns them with no mercy. The cats are dashed against the sharp river rocks as they feebly try to cling to whatever they can. A mountain river is no place for a cat to be, and despite their best efforts, the cold water washes the patrol downriver and far away..."
                 ],
                 "exp_gained": 0,
                 "lost": [
@@ -277,6 +281,7 @@
                         "cats": [
                             "some_patrol"
                         ],
+                        "body": false,
                         "history": "m_c died trying to cross a dangerous river."
                     }
                 ]
@@ -395,7 +400,7 @@
                 "condition": [
                     {
                         "cats": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "condition": [
                             "persistent_headaches"
@@ -407,13 +412,10 @@
                 "frequency": 4,
                 "outcome_art": "halloween/hal_mothmanoutcome",
                 "strings": [
-                    "Caution has always been in {PRONOUN/s_c0/poss} blood, and this, this has to be why. Frozen to the ground so completely that the frost grows over {PRONOUN/s_c0/poss} fur as {PRONOUN/s_c0/subject} {VERB/s_c0/wait/waits}, s_c0 refuses to twitch so much as a whisker until the moth-Twoleg leaves."
+                    "Caution has always been in {PRONOUN/p_l/poss} blood, and this, this has to be why. Frozen to the ground so completely that the frost grows over {PRONOUN/p_l/poss} fur as {PRONOUN/p_l/subject} {VERB/p_l/wait/waits}, p_l refuses to twitch so much as a whisker until the moth-Twoleg leaves."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "trait": [
                                 "lonesome",
@@ -443,7 +445,7 @@
                 "condition": [
                     {
                         "cats": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "condition": [
                             "seizure_prone"
@@ -461,7 +463,7 @@
                 "death": [
                     {
                         "cats": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "history": "m_c was taken as the Mothman's snack."
                     }
@@ -477,7 +479,7 @@
                 "death": [
                     {
                         "cats": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "history": "m_c was killed by the collapsing mountain slopes, an event predicted by the appearance of the Mothman."
                     }
@@ -571,7 +573,7 @@
             ]
         },
         "chance_of_success": 20,
-        "patrol_art": "bord_general_intro",
+        "patrol_art": "cat_sprites/gen_bord_dogscent_Wr",
         "intro_strings": [
             "p_l sniffs the border carefully. It could be dog scent, but more likely, without any Twoleg intrusions, this scent is wolf instead. That wouldn't be good news for c_n."
         ],
@@ -582,33 +584,9 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "c_n's borders are long and vertical, covering steep rocky slopes. An intrusion of wolves would be disastrous, it'd be so easy for them to hide, and the beasts eat cat meat like a delicacy. p_l immediately ends {PRONOUN/p_l/poss} border patrol to bring this news to camp."
-                ],
-                "exp_gained": 40,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust",
-                            "respect"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_to brought valuable news of possible wolves back to camp."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "p_l turns away from the border, {PRONOUN/p_l/poss} heart pounding. {PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} to tell {PRONOUN/p_l/poss} clanmates before someone ends up in a wolf's belly."
+                    "c_n's borders are long and vertical, covering steep rocky slopes. An intrusion of wolves would be disastrous, it'd be so easy for them to hide, and the beasts eat cat meat like a delicacy. p_l immediately ends {PRONOUN/p_l/poss} border patrol to bring this news to camp.",
+                    "p_l turns away from the border, {PRONOUN/p_l/poss} heart pounding. {PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} to tell {PRONOUN/p_l/poss} clanmates before someone ends up in a wolf's belly.",
+                    "All dog-beasts, wolves included, are driven by their noses. p_l locates a safe lookout above, pads back to the border, and leaves a stinky, unburied present. {PRONOUN/p_l/subject/CAP} {VERB/p_l/wait/waits}. {PRONOUN/p_l/poss/CAP} enemy gamboles along the trail, snapping up the cat scat into its jaws, apparently pleased. It's a worthwhile trade, to have won knowledge of what c_n faces."
                 ],
                 "exp_gained": 40,
                 "relationship_changes": [
@@ -633,6 +611,7 @@
             },
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
                 "strings": [
                     "The potential wolf scent makes p_l nervous enough to dance in place — and that's what saves {PRONOUN/p_l/object}, being already moving when the trap is sprung. The doglike beast isn't built to pounce. p_l races away, streaking home through a rock maze that leaves the frustrated wolf howling in {PRONOUN/p_l/poss} wake."
                 ],
@@ -640,10 +619,11 @@
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "s_c0"
+                            "p_l"
                         ],
                         "cats_from": [
-                            "clan"
+                            "clan",
+                            "high_social"
                         ],
                         "mutual": false,
                         "values": [
@@ -652,47 +632,19 @@
                         ],
                         "amount": 10,
                         "log": {
-                            "cats_from": "cat_to was able to escape a wolf's clutches, impressing cat_from."
+                            "cats_from": "cat_from heard about cat_to's narrow escape from a wolf."
                         }
                     }
                 ]
             },
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
                 "strings": [
-                    "All dog-beasts, wolves included, are driven by their noses. p_l locates a safe lookout above, pads back to the border, and leaves a stinky, unburied present. They wait. Their enemy gamboles along the trail, snapping up the cat scat into its jaws, apparently pleased. It's a worthwhile trade, to have won knowledge of what c_n faces."
-                ],
-                "exp_gained": 40,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust",
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_to brought valuable news of a wolf in the territory back to camp."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 bolts back to camp, easily keeping ahead of the beast. {PRONOUN/s_c0/subject/CAP} {VERB/s_c0/burst/bursts} into camp, yowling a warning with plenty of time for c_n to prepare to drive the wolf away."
+                    "As soon as p_l lays eyes on it, {PRONOUN/p_l/subject} bolts back to camp, easily keeping ahead of the beast. {PRONOUN/p_l/subject/CAP} {VERB/p_l/burst/bursts} into camp, yowling a warning with plenty of time for c_n to prepare to drive the wolf away."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "skill": [
                                 "RUNNER,2"
@@ -704,29 +656,29 @@
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "cats_from": [
-                            "clan"
+                            "clan",
+                            "-high_lawful"
                         ],
                         "mutual": false,
                         "values": [
                             "trust",
                             "respect"
                         ],
-                        "amount": 15,
+                        "amount": 10,
                         "log": {
                             "cats_from": "cat_to was quick enough to beat a wolf back to camp, giving the Clan time to prepare for a fight."
                         }
                     },
                     {
                         "cats_to": [
-                            "r_c0"
+                            "p_l"
                         ],
                         "cats_from": [
                             "clan",
-                            "high_lawful",
-                            "low_aggress"
+                            "high_lawful"
                         ],
                         "mutual": false,
                         "values": [
@@ -736,21 +688,19 @@
                         ],
                         "amount": -15,
                         "log": {
-                            "cats_from": "Though it didn't end in disaster, cat_from doesn't approve of cat_to leading a wolf back to camp."
+                            "cats_from": "Though it didn't end in disaster, cat_from didn't approve of cat_to leading a wolf back to camp."
                         }
                     }
                 ]
             },
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_angrycat_Wr",
                 "strings": [
-                    "This wolf might be trying to hunt c_n, but s_c0 is nobody's prey. {PRONOUN/s_c0/subject/CAP} {VERB/s_c0/follow/follows} the fresh scent trail to its conclusion, throwing {PRONOUN/s_c0/self} at the unprepared wolf, claws raking through its gray pelt and leaving bloody tracks in {PRONOUN/s_c0/poss} wake, convincing proof that the lone wolf should go elsewhere for an easy meal."
+                    "This wolf might be trying to hunt c_n, but p_l is nobody's prey. {PRONOUN/p_l/subject/CAP} {VERB/p_l/follow/follows} the fresh scent trail to its conclusion, throwing {PRONOUN/p_l/self} at the unprepared wolf, claws raking through its gray pelt and leaving bloody tracks in {PRONOUN/p_l/poss} wake, convincing proof that the lone wolf should go elsewhere for an easy meal."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "skill": [
                                 "FIGHTER,3"
@@ -762,7 +712,7 @@
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "s_c0"
+                            "p_l"
                         ],
                         "cats_from": [
                             "clan"
@@ -774,21 +724,19 @@
                         ],
                         "amount": 20,
                         "log": {
-                            "cats_from": "cat_to confronted a wolf and won!"
+                            "cats_from": "cat_from heard how cat_to ambushed a wolf!"
                         }
                     }
                 ]
             },
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_hunt_funrun_Wr",
                 "strings": [
-                    "{PRONOUN/s_c0/subject/CAP} {VERB/s_c0/don't/doesn't} feel like {PRONOUN/s_c0/subject} {VERB/s_c0/have/has} anything like the skill or power, but s_c0 would give {PRONOUN/s_c0/poss} life for c_n, charging in to courageously lead the wolf away from c_n territory. Each booming yip heralds {PRONOUN/s_c0/poss} doom, each rancid breath the last thing {PRONOUN/s_c0/subject}'ll ever smell, but somehow, eventually, limbs and lungs burning, {PRONOUN/s_c0/subject} {VERB/s_c0/leap/leaps} to refuge."
+                    "{PRONOUN/p_l/subject/CAP} {VERB/p_l/don't/doesn't} feel like {PRONOUN/p_l/subject} {VERB/p_l/have/has} the skill or power to take on a wolf single-pawed, but p_l would give {PRONOUN/p_l/poss} life for c_n. {PRONOUN/p_l/subject/CAP} {VERB/p_l/charge/charges} in courageously to lead the wolf away from c_n territory. Each booming yip could be the herald of {PRONOUN/p_l/poss} doom, each rancid breath the last thing {PRONOUN/p_l/subject} might ever smell, but somehow, limbs and lungs burning, {PRONOUN/p_l/subject} eventually {VERB/p_l/leap/leaps} to refuge."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "trait": [
                                 "ambitious",
@@ -808,19 +756,19 @@
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "s_c0"
+                            "p_l"
                         ],
                         "cats_from": [
-                            "clan"
+                            "some_clan"
                         ],
                         "mutual": false,
                         "values": [
                             "trust",
                             "respect"
                         ],
-                        "amount": 25,
+                        "amount": 15,
                         "log": {
-                            "cats_from": "cat_to confronted a wolf and won!"
+                            "cats_from": "cat_from heard how cat_to risked {PRONOUN/cat_to/poss} life to lead a wolf away from the territory."
                         }
                     }
                 ]
@@ -828,11 +776,29 @@
         ],
         "fail_outcomes": [
             {
-                "frequency": 3,
+                "frequency": 2,
+                "outcome_art": "cat_sprites/gen_coyote_Wr",
                 "strings": [
                     "p_l would give {PRONOUN/p_l/poss} life to protect c_n, and as {PRONOUN/p_l/subject} {VERB/p_l/lead/leads} the huge wolf away from the Clan, in {PRONOUN/p_l/poss} heart, {PRONOUN/p_l/subject} {VERB/p_l/accept/accepts} that's what {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} doing. As darkness closes in around {PRONOUN/p_l/object} and the wolf's jaws descend again, p_l tries to sink {PRONOUN/p_l/poss} claws into its face, and hopes desperately that {PRONOUN/p_l/subject} led it far enough."
                 ],
                 "exp_gained": 0,
+                "involved_cats": {
+                    "p_l": {
+                        "stat": {
+                            "trait": [
+                                "ambitious",
+                                "compassionate",
+                                "confident",
+                                "faithful",
+                                "fierce",
+                                "loving",
+                                "loyal",
+                                "responsible",
+                                "righteous"
+                            ]
+                        }
+                    }
+                },
                 "relationship_changes": [
                     {
                         "cats_to": [
@@ -863,10 +829,28 @@
             },
             {
                 "frequency": 3,
+                "outcome_art": "cat_sprites/gen_coyote_Wr",
                 "strings": [
                     "p_l would give their life to protect c_n, and as {PRONOUN/p_l/subject} {VERB/p_l/charge/charges} past the huge wolf to lead it far, far from c_n, {PRONOUN/p_l/subject} {VERB/p_l/accept/accepts} it. Fear gives {PRONOUN/p_l/object} speed, but it only takes one successful hit. Miraculously {PRONOUN/p_l/subject} {VERB/p_l/fly/flies} out of the dog's jaws while it shakes {PRONOUN/p_l/object}, landing in a refuge. p_l is injured, desperate, and terrified — but {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} alive."
                 ],
                 "exp_gained": 0,
+                "involved_cats": {
+                    "p_l": {
+                        "stat": {
+                            "trait": [
+                                "ambitious",
+                                "compassionate",
+                                "confident",
+                                "faithful",
+                                "fierce",
+                                "loving",
+                                "loyal",
+                                "responsible",
+                                "righteous"
+                            ]
+                        }
+                    }
+                },
                 "relationship_changes": [
                     {
                         "cats_to": [
@@ -895,24 +879,26 @@
                             "big_bite_injury"
                         ],
                         "scar_history": "m_c was scarred defending c_n against a wolf.",
-                        "death_history": "m_c died of injuries inflicted by a large wolf."
+                        "death_history": "m_c died of injuries inflicted by a wolf while trying to lead it away from the Clan."
                     }
                 ]
             },
             {
                 "frequency": 4,
+                "outcome_art": "cat_sprites/gen_coyote_Wr",
                 "strings": [
-                    "s_c0 knows wolves are dangerous, but {PRONOUN/s_c0/subject} {VERB/s_c0/are/is} stronger and better than a simple beast. However, s_c0 underestimates the dog's power. In the struggle, the wolf manages to overpower {PRONOUN/s_c0/object} and delivers a vicious bite, leaving {PRONOUN/s_c0/object} with a deep wound on {PRONOUN/s_c0/poss} leg. {PRONOUN/s_c0/subject/CAP} narrowly escapes with {PRONOUN/s_c0/poss} life."
+                    "p_l knows wolves are dangerous, but what better way to prove {PRONOUN/p_l/poss} strength and devotion to {PRONOUN/p_l/poss} Clan? However, p_l underestimates the beast's power. It overpowers {PRONOUN/p_l/object} easily and delivers a vicious bite, leaving {PRONOUN/p_l/object} with a deep wound on {PRONOUN/p_l/poss} leg. {PRONOUN/p_l/subject/CAP} only narrowly escapes with {PRONOUN/p_l/poss} life."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "trait": [
                                 "ambitious",
-                                "arrogant"
+                                "arrogant",
+                                "daring",
+                                "insecure",
+                                "competitive",
+                                "troublesome"
                             ]
                         }
                     }
@@ -921,88 +907,49 @@
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "s_c0"
+                            "p_l"
                         ],
                         "cats_from": [
                             "clan",
                             "high_stable",
-                            "low_aggress"
+                            "-high_aggress"
                         ],
                         "mutual": false,
                         "values": [
                             "trust",
                             "respect"
                         ],
-                        "amount": -5,
+                        "amount": -10,
                         "log": {
-                            "cats_from": "cat_from heard that cat_to foolishly believed {PRONOUN/cat_to/self} a match for a wolf."
+                            "cats_from": "cat_from heard that cat_to tried to take on a wolf single-pawed."
                         }
                     }
                 ],
                 "condition": [
                     {
                         "cats": [
-                            "s_c0"
+                            "p_l"
                         ],
                         "condition": [
                             "mangled_leg"
                         ],
-                        "scar_history": "m_c bears a mangled leg after thinking {PRONOUN/m_c/subject} could take on a wolf by {PRONOUN/m_c/self}",
+                        "scar_history": "m_c bears a mangled leg after thinking {PRONOUN/m_c/subject} could take on a wolf by {PRONOUN/m_c/self}.",
                         "death_history": "m_c died from {PRONOUN/m_c/poss} injuries after trying to take on a wolf alone."
                     }
                 ]
             },
             {
-                "frequency": 3,
+                "frequency": 2,
+                "outcome_art": "cat_sprites/gen_dead_Wr_EXPLICIT",
+                "outcome_art_clean": "animals/gen_deadghost_WrSc",
                 "strings": [
-                    "s_c0 knows a large wolf is dangerous, but knows {PRONOUN/s_c0/self} to be stronger and better than a simple beast. However, s_c0 underestimates the dog's power. In the struggle, the dog manages to overpower {PRONOUN/s_c0/object} and delivers a vicious bite, pulling s_c0 down to the ground."
+                    "The wolf turns out to be closer than expected. Frozen in the face of the large threat, p_l is unable to move as the jaws descend upon {PRONOUN/p_l/object}."
                 ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "trait": [
-                                "ambitious",
-                                "arrogant"
-                            ]
-                        }
-                    }
-                },
                 "exp_gained": 0,
                 "death": [
                     {
                         "cats": [
-                            "s_c0"
-                        ],
-                        "history": "m_c died after trying to take on a wolf alone."
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "Frozen in the face of the large threat, s_c0 is unable to move as the jaws descend upon {PRONOUN/s_c0/object}."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "trait": [
-                                "ambitious",
-                                "arrogant"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 0,
-                "death": [
-                    {
-                        "cats": [
-                            "s_c0"
+                            "p_l"
                         ],
                         "history": "m_c died to a wolf after freezing up."
                     }
@@ -1010,8 +957,9 @@
             },
             {
                 "frequency": 4,
+                "outcome_art": "backgrounds/mtn_sett",
                 "strings": [
-                    "p_l turns to flee and it's only by the grace of StarClan that {PRONOUN/p_l/poss} eyes are drawn to a small cave, a rocky refuge as the wolves bark their fury outside. Not all of p_l makes it inside."
+                    "The wolf turns out to be closer than expected. p_l turns to flee and it's only by the grace of StarClan that {PRONOUN/p_l/poss} eyes are drawn to a small cave, a rocky refuge as the wolves bark their fury outside. Not all of p_l makes it inside."
                 ],
                 "exp_gained": 40,
                 "condition": [
@@ -1032,21 +980,16 @@
                 ]
             },
             {
-                "frequency": 4,
+                "frequency": 2,
+                "outcome_art": "cat_sprites/gen_dead_Wr_EXPLICIT",
+                "outcome_art_clean": "animals/gen_deadghost_WrSc",
                 "strings": [
-                    "Maybe s_c0 should have been paying more attention. {PRONOUN/s_c0/subject/CAP} {VERB/s_c0/see/sees} darkness around {PRONOUN/s_c0/object}, and {VERB/s_c0/realize/realizes} the terrible mistake of {PRONOUN/s_c0/poss} distraction."
+                    "Maybe p_l should have been paying more attention. {PRONOUN/p_l/subject/CAP} {VERB/p_l/see/sees} darkness around {PRONOUN/p_l/object}, and {VERB/p_l/realize/realizes} the terrible mistake of {PRONOUN/p_l/poss} distraction."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "trait": [
-                                "childish",
-                                "playful",
-                                "insecure",
-                                "strange",
                                 "oblivious"
                             ]
                         }
@@ -1056,9 +999,9 @@
                 "death": [
                     {
                         "cats": [
-                            "s_c0"
+                            "p_l"
                         ],
-                        "history": "m_c died due to not paying attention to {PRONOUN/m_c/poss} surroundings."
+                        "history": "m_c was killed by a wolf while distracted on patrol."
                     }
                 ]
             }

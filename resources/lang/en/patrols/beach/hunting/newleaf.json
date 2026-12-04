@@ -1,1 +1,147 @@
-[]
+[
+    {
+        "event_id": "bch_hunt_stingray1",
+        "types": [
+            "hunting"
+        ],
+        "frequency": 4,
+        "location": [
+            "beach"
+        ],
+        "season": [
+            "newleaf"
+        ],
+        "required_cat_types": {
+            "patrol_cats": [
+                3,
+                6
+            ],
+            "normal adult": [
+                1,
+                5
+            ],
+            "apprentice": [
+                1,
+                5
+            ]
+        },
+        "involved_cats": {
+            "r_c1": {
+                "status": [
+                    "apprentice"
+                ],
+                "stat": {
+                    "trait": [
+                        "-responsible",
+                        "-wise"
+                    ]
+                }
+            }
+        },
+        "chance_of_success": 50,
+        "patrol_art": "hunt_general_intro",
+        "intro_strings": [
+            "r_c1 spots a flat pancake of an animal, trapped in the tide pools, and flips it out from its sanctuary, circling and mocking it as it flops gasping for water on the rocks."
+        ],
+        "decline_strings": [
+            "The stingray, much more capable of movement than r_c1 thought, flops back into the tide pool and out of reach."
+        ],
+        "success_outcomes": [
+            {
+                "frequency": 4,
+                "strings": [
+                    "p_l waves a tail across r_c1's path, stopping {PRONOUN/r_c1/object} with a stern stare. Remember that the suffocating stingray still has its barbs. It's not a joking matter. r_c1 nods and apologizes. Every hunt deserves respect."
+                ],
+                "exp_gained": 30,
+                "relationship_changes": [
+                    {
+                        "cats_to": [
+                            "p_l"
+                        ],
+                        "cats_from": [
+                            "r_c1"
+                        ],
+                        "mutual": false,
+                        "values": [
+                            "comfort"
+                        ],
+                        "amount": -8,
+                        "log": {
+                            "cats_from": "cat_from was embarrassed when cat_to had to scold {PRONOUN/cat_from/object} into taking a stingray seriously."
+                        }
+                    },
+                    {
+                        "cats_to": [
+                            "p_l"
+                        ],
+                        "cats_from": [
+                            "r_c1"
+                        ],
+                        "mutual": false,
+                        "values": [
+                            "trust",
+                            "respect"
+                        ],
+                        "amount": 10,
+                        "log": {
+                            "cats_from": "cat_from appreciated cat_to warned {PRONOUN/cat_from/object} to be careful around a stingray."
+                        }
+                    },
+                    {
+                        "cats_to": [
+                            "r_c1"
+                        ],
+                        "cats_from": [
+                            "p_l"
+                        ],
+                        "mutual": false,
+                        "values": [
+                            "respect"
+                        ],
+                        "amount": -8,
+                        "log": {
+                            "cats_from": "cat_from wasn't happy with cat_to for mocking a stingray."
+                        }
+                    }
+                ],
+                "supply": [
+                    {
+                        "type": "freshkill",
+                        "adjust": "increase_medium"
+                    }
+                ]
+            }
+        ],
+        "fail_outcomes": [
+            {
+                "frequency": 4,
+                "strings": [
+                    "Confident of {PRONOUN/r_c1/poss} success, r_c1 pounces on the struggling stingray — only to feel a sharp, deep pain in {PRONOUN/r_c1/poss} side where the stingray's barb hits home."
+                ],
+                "exp_gained": 0,
+                "supply": [
+                    {
+                        "type": "freshkill",
+                        "adjust": "increase_medium"
+                    }
+                ],
+                "condition": [
+                    {
+                        "cats": [
+                            "r_c1"
+                        ],
+                        "condition": [
+                            "small_cut",
+                            "venom_sickness"
+                        ],
+                        "scar_pool_override": [
+                            "QUILLSIDE"
+                        ],
+                        "scar_history": "m_c was permanently marked by the barb of a stingray as an apprentice.",
+                        "death_history": "m_c died from the strike of a stingray encountered on a hunt as a foolish apprentice."
+                    }
+                ]
+            }
+        ]
+    }
+]

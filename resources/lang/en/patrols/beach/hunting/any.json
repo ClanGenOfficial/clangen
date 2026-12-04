@@ -180,7 +180,8 @@
                 "relationship_changes": [
                     {
                         "cats_from": [
-                            "patrol_cats"
+                            "patrol_cats",
+                            "-low_aggress"
                         ],
                         "cats_to": [
                             "patrol_cats"
@@ -283,30 +284,9 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l gets the chance to try out an idea {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been sitting on for a while. There's a poorly built rabbit warren in the sand dunes that {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} spotted, and {PRONOUN/p_l/subject} {VERB/p_l/dig/digs} down into one of the dens, fishing baby rabbits out by the pawful."
-                ],
-                "involved_cats": {
-                    "p_l": {
-                        "stat": {
-                            "skill": [
-                                "CLEVER,1"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_large"
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
+                    "p_l gets the chance to try out an idea {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been sitting on for a while. There's a poorly built rabbit warren in the sand dunes that {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} spotted, and {PRONOUN/p_l/subject} {VERB/p_l/dig/digs} down into one of the dens, fishing baby rabbits out by the pawful.",
                     "p_l gets the chance to try out an idea {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been sitting on for a while. There's a poorly built rabbit warren that {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} spotted in the sand dunes, and {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} to dig down into one of the dens, fishing a couple baby rabbits out. This is a good spot to remember if c_n hits hard times."
-                ],
+                    ],
                 "involved_cats": {
                     "p_l": {
                         "stat": {
@@ -366,27 +346,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l starts the day with endless energy, but as one hunt fails after another, it very quickly runs dry. {PRONOUN/p_l/subject/CAP} {VERB/p_l/come/comes} back to camp, empty-pawed and prickling with frustration."
-                ],
-                "involved_cats": {
-                    "p_l": {
-                        "stat": {
-                            "trait": [
-                                "bold",
-                                "childish",
-                                "confident",
-                                "daring",
-                                "playful",
-                                "flamboyant"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 0
-            },
-            {
-                "frequency": 4,
-                "strings": [
+                    "p_l starts the day with endless energy, but as one hunt fails after another, it very quickly runs dry. {PRONOUN/p_l/subject/CAP} {VERB/p_l/come/comes} back to camp, empty-pawed and prickling with frustration.",
                     "p_l starts the day with endless energy, but as one hunt fails after another, it very quickly runs dry. {PRONOUN/p_l/subject/CAP} {VERB/p_l/give/gives} up and {VERB/p_l/return/returns} to do some work around camp."
                 ],
                 "involved_cats": {
@@ -554,7 +514,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "Easily swayed by the delicious smell, s_c0 wanders recklessly into the sheltered space, only to smack into a metal wall. Inside the trap, a young fox starts up a distressed wail, and s_c0 feels sympathy {PRONOUN/s_c0/subject} never expected to feel for a fox, as well as the heart-stopping realization that it could easily have been {PRONOUN/s_c0/object}."
+                    "Easily swayed by the delicious smell, s_c0 wanders recklessly into the sheltered space, only to bump into a metal wall. Inside the trap, a young fox starts up a distressed wail, and s_c0 feels sympathy {PRONOUN/s_c0/subject} never expected to feel for a fox, as well as the heart-stopping realization that it could easily have been {PRONOUN/s_c0/object}."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -946,7 +906,7 @@
             {
                 "frequency": 3,
                 "strings": [
-                    "The patrol pounces in a coordinated strike on the massive potential prey — but this prey has more arms than there are cats, and it takes all their energy to wrestle with the titanically strong long arms. The patrol takes a couple hours to rest afterwards before they try moving it, and in the end, they almost lose the octopus' body to the tides."
+                    "The patrol pounces in a coordinated strike on the massive potential prey — but this prey has more arms than there are cats, and it takes all their energy to wrestle with the titanically strong long arms. The patrol takes a long rest before they try moving it, and they almost lose the octopus' body to the rising tide."
                 ],
                 "exp_gained": 30,
                 "relationship_changes": [
@@ -1225,7 +1185,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "Confronted with the roiling mass of flesh, s_c0 panics and is no help as the patrol tries to decide what to do. In the end, the octopus slithers into the ocean and disappears."
+                    "Confronted with the roiling mass of flesh, s_c0 panics and is no help in deciding what to do. While {PRONOUN/s_c0/subject} is calming down, the octopus slithers into the ocean and disappears."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -1237,7 +1197,6 @@
                                 "nervous",
                                 "insecure",
                                 "childish",
-                                "lonesome",
                                 "loving",
                                 "careful"
                             ]
@@ -1837,7 +1796,7 @@
             ]
         },
         "chance_of_success": 40,
-        "patrol_art": "bch_hunt_redfox_scavenge",
+        "patrol_art": "animals/bch_redfoxscavenge_EXPLICIT",
         "patrol_art_clean": "hunt_general_intro",
         "intro_strings": [
             "The patrol catches the scent of a red fox. When they track it down, they find it feeding on a shark that the waves have washed ashore in the night."
@@ -1902,7 +1861,8 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 shows {PRONOUN/s_c0/poss} strength, leading the fight against the fox. By working together and keeping it distracted, the cats harry and harass the fox until it gives up and runs."
+                    "s_c0 shows off {PRONOUN/s_c0/poss} strength, leading the fight against the fox. By working together and keeping it distracted, the cats harry and harass the fox until it gives up and runs.",
+                    "s_c0 shows off {PRONOUN/s_c0/poss} strength, leading the fight against the fox. By working together and keeping it distracted, the cats harry and harass the fox until s_c0 lands a crucial blow, snapping a tendon in one of the fox's hindlegs. The fox runs, but there's no way it'll live long with such a severe injury."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -2116,72 +2076,6 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 shows {PRONOUN/s_c0/poss} strength, leading the fight against the fox. By working together and keeping it distracted, the cats harry and harass the fox until s_c0 lands a crucial blow, snapping a tendon in one of the fox's hindlegs. The fox runs, but there's no way it'll live long with such a severe injury."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "FIGHTER,1"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from saw cat_to land the blow on a fox that won the battle."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to's patrol drove off a scavenging fox."
-                        }
-                    }
-                ],
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_large"
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
                     "The patrol launches into battle, keeping the fox on the defensive with teamwork. In an act of daring bravery, s_c0 darts low to the ground, gets under its snout, and sinks {PRONOUN/s_c0/poss} teeth into the fox's throat. s_c0 holds on grimly as the rest of the patrol takes the opportunity to bring the fox down for good."
                 ],
                 "required_cat_types": {
@@ -2256,7 +2150,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "The patrol fails to drive away the fox, which keeps possession of the food. However, there were no injuries."
+                    "The patrol fails to drive away the fox, which keeps possession of the food. At least there were no injuries."
                 ],
                 "exp_gained": 0,
                 "relationship_changes": [
@@ -2335,7 +2229,7 @@
             {
                 "frequency": 3,
                 "strings": [
-                    "s_c0 means well, but {PRONOUN/s_c0/subject}{VERB/s_c0/'re/'s} overconfident in {PRONOUN/s_c0/poss} attack, and the fox manages to sink its teeth into {PRONOUN/s_c0/object}. The patrol is forced to retreat, hissing and spitting to ward the fox away from their injured Clanmate."
+                    "s_c0 means to lead the charge, but {PRONOUN/s_c0/subject}{VERB/s_c0/'re/'s} overconfident in {PRONOUN/s_c0/poss} attack, and the fox manages to sink its teeth into {PRONOUN/s_c0/object}. The patrol is forced to retreat, hissing and spitting to ward the fox away from their injured Clanmate."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -2420,7 +2314,7 @@
             ]
         },
         "chance_of_success": 40,
-        "patrol_art": "bch_hunt_foxgray_scavenge",
+        "patrol_art": "animals/bch_foxgrayscavenge_EXPLICIT",
         "patrol_art_clean": "hunt_general_intro",
         "intro_strings": [
             "The patrol catches the scent of a fox, but is it red or gray? Tracking it, they find a stocky gray fox feeding on an unidentifiable but deliciously stinky mound of carrion the sea has washed up onto the shore."
@@ -2526,7 +2420,8 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 shows {PRONOUN/s_c0/poss} strength, leading the fight against the gray fox. By working together and keeping it distracted, the cats harry and harass the fox until it gives up and runs."
+                    "s_c0 shows off {PRONOUN/s_c0/poss} strength, leading the fight against the gray fox. By working together and keeping it distracted, the cats harry and harass the fox until it gives up and runs.",
+                    "s_c0 shows off {PRONOUN/s_c0/poss} strength, leading the fight against the fox. By working together and keeping it distracted, the cats harry and harass the fox until s_c0 lands a crucial blow, snapping a tendon in one of the fox's hindlegs. The fox runs, but there's no way it'll live long with such a severe injury."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -2672,72 +2567,6 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 shows {PRONOUN/s_c0/poss} strength, leading the fight against the fox. By working together and keeping it distracted, the cats harry and harass the fox until s_c0 lands a crucial blow, snapping a tendon in one of the fox's hindlegs. The fox runs, but there's no way it'll live long with such a severe injury."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "FIGHTER,1"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from saw cat_to land the blow on a fox that won the battle."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to's patrol drove off a scavenging fox."
-                        }
-                    }
-                ],
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_large"
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
                     "The patrol launches into battle, keeping the fox on the defensive with teamwork. In an act of daring bravery, s_c0 darts low to the ground, gets under its snout, and sinks {PRONOUN/s_c0/poss} teeth into the fox's throat. s_c0 holds on grimly as the rest of the patrol takes the opportunity to bring the fox down for good."
                 ],
                 "required_cat_types": {
@@ -2812,7 +2641,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "The patrol fails to drive away the fox, which keeps possession of the food. However, there were no injuries."
+                    "The patrol fails to drive away the fox, which keeps possession of the food. At least there were no injuries."
                 ],
                 "exp_gained": 0,
                 "relationship_changes": [
@@ -3042,7 +2871,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "They're a small patrol but a skilled one. When they track down the red fox at the end of the scent trail, they have enough skill and muscle to drive it off from the fish it was gnawing on. The cats gather around the prey, congratulating each other."
+                    "They're a small patrol, but a capable one. When they track down the red fox at the end of the scent trail, they have enough skill and muscle to drive it off from the fish it was gnawing on. The cats gather around the prey, congratulating each other."
                 ],
                 "required_cat_types": {
                     "normal adult": [
@@ -3110,6 +2939,9 @@
                                 "responsible",
                                 "thoughtful",
                                 "wise"
+                            ],
+                            "skill": [
+                                "CLEVER,2"
                             ]
                         }
                     }
@@ -3160,7 +2992,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l leads the patrol to the end of the scent trail, where a red fox sits plucking the feathers off a plump seagull. With careful signals, the cats set up an ambush. Having more cats makes the patrol far more of a threat to the red fox, and the creature panics when they reveal themselves. They win the bird, but r_c0 nearly gets injured in the scuffle. It's only the quick thinking of p_l shoving them both out of the way that saves their pelts."
+                    "p_l leads the patrol to the end of the scent trail, where a red fox sits plucking the feathers off a plump seagull. With careful signals, the cats set up an ambush. The creature panics when they reveal themselves, alarmed by the number of foes. They manage to steal the bird, but the fox lunges for a bite at r_c0, and it's only the quick thinking of p_l shoving {PRONOUN/s_c0/object} out of the way that saves {PRONOUN/s_c0/poss} pelt."
                 ],
                 "required_cat_types": {
                     "normal adult": [
@@ -3233,7 +3065,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "With such a big patrol and with s_c0 there, when they track down the red fox at the end of the scent trail, they have more than enough skill and muscle to drive it off from the fish it was gnawing on. The cats gather around it, congratulating each other."
+                    "With such a big patrol and s_c0 with them, when they track down the red fox at the end of the scent trail, they have more than enough skill and muscle to drive it off from the fish it was gnawing on. The cats gather around it, congratulating each other."
                 ],
                 "required_cat_types": {
                     "normal adult": [
@@ -3269,7 +3101,7 @@
                         ],
                         "amount": 8,
                         "log": {
-                            "cats_from": "cat_from's patrol was able to steal a fish from a fox thanks to cat_to's skills."
+                            "cats_from": "cat_from's patrol was able to steal a fish from a fox thanks to cat_to's skill."
                         }
                     },
                     {
@@ -3378,7 +3210,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "The trail leads to a gray fox, and s_c0 makes sure it both relinquishes its poached prey and flees for the border with its tail between its legs. The smaller predator can't stand up to a patrol working together."
+                    "The trail leads to a gray fox, and s_c0 makes sure it both relinquishes its poached prey and flees for the border with its tail between its legs. The smaller predator can't stand up to a c_n patrol working together."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -3439,7 +3271,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "The cats follow the trail, and s_c0 urges caution. There's no reason to rush into things. Sure enough, they find a gray fox. It's digging at a rotten log, unearthing insects. The patrol uses the presence of the other predator as a distraction to bring down a plump bird, one that was too busy watching the fox to guard from them, and the fox is left unscathed to keep bug hunting."
+                    "The cats follow the trail, and s_c0 urges caution. There's no reason to rush into things. Sure enough, they find a gray fox. It's digging at a rotten log, unearthing insects. The patrol uses the presence of the other predator as a distraction to bring down a plump bird, one that was too busy watching the fox to notice them, and the fox is left to its bug hunting."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -3476,7 +3308,7 @@
                         ],
                         "amount": 5,
                         "log": {
-                            "cats_from": "cat_to's caution and clever thinking helped cat_from's patrol use a gray fox to distract prey during a hunt."
+                            "cats_from": "cat_to's prudence helped cat_from's patrol use a gray fox to distract prey during a hunt."
                         }
                     }
                 ],
@@ -3625,7 +3457,7 @@
             {
                 "frequency": 3,
                 "strings": [
-                    "The patrol tracks down a red fox and finds it with fresh-kill dangling from its jaws. s_c0 bursts from cover without warning, trying to intimidate the fox, and the overconfident attack ends in disaster when the fox sinks its fangs into s_c0. The rest of the patrol rescues their annoying Clanmate while the fox runs off with what could've been their dinner."
+                    "The patrol tracks down a red fox and finds it with fresh-kill dangling from its jaws. s_c0 bursts from cover without warning, trying to intimidate the fox, but {PRONOUN/s_c0/poss} attack ends in failure when the fox sinks its fangs into {PRONOUN/s_c0/object}. The rest of the patrol have to rescue their Clanmate from the fox, who runs off with what could've been their dinner."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -3664,7 +3496,7 @@
                         ],
                         "amount": -5,
                         "log": {
-                            "cats_from": "cat_to's hasty attack spoiled cat_from's patrol's chance to steal a fox's prey. cat_from wasn't happy with cat_to."
+                            "cats_from": "cat_to's hasty attack spoiled cat_from's patrol's chance to steal a fox's prey."
                         }
                     }
                 ],
@@ -3690,7 +3522,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "The patrol tracks down a gray fox trespassing on c_n land. s_c0 runs at it without thinking, and instead of intimidating the fox into fleeing for the border, the hasty attack makes the gray fox skitter up a cliff and start yelping. It takes all afternoon to wait the fox out and then herd it more carefully away from c_n's hunting grounds, and nobody's happy with s_c0."
+                    "The patrol tracks down a gray fox trespassing on c_n land. s_c0 runs at it without thinking, and instead of intimidating the fox into fleeing for the border, it skitters up a cliff and starts yelping. The patrol wastes all afternoon waiting the fox out, to herd it more carefully away from c_n's hunting grounds, and everyone silently blames s_c0."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -3744,7 +3576,7 @@
             {
                 "frequency": 3,
                 "strings": [
-                    "p_l leads the patrol to the end of the scent trail, where a gray fox sits grooming its fur in the sunshine. With careful signals, the cats set up an ambush, but the small gray fox panics beyond anything any cat expected, and as it flees, convinced its life is in danger, it lashes out at r_c0."
+                    "p_l leads the patrol to the end of the scent trail, where a gray fox sits grooming its fur in the sunshine. With careful signals, the cats set up an ambush, but the small gray fox panics beyond anything any cat expected, and it lashes out violently at r_c0 before fleeing."
                 ],
                 "involved_cats": {
                     "r_c0": {}
@@ -3791,7 +3623,7 @@
             {
                 "frequency": 3,
                 "strings": [
-                    "The patrol tracks down a gray fox trespassing on c_n land. s_c0 runs at it without thinking, and instead of intimidating the fox into fleeing for the border, the hasty attack makes the gray fox skitter up a cliff and start yelping. s_c0 tries to make up for the mistake by following the fox up into the branches, which goes even more poorly and forces the patrol to help {PRONOUN/s_c0/object} back to the medicine cat den."
+                    "The patrol tracks down a gray fox trespassing on c_n land. s_c0 runs at it without thinking, and instead of intimidating the fox into fleeing for the border, it skitters up a cliff and starts yelping. s_c0 tries to make up for {PRONOUN/s_c0/poss} mistake by following the fox up the cliff, which goes even more poorly and forces the patrol to help {PRONOUN/s_c0/object} back to the medicine cat den."
                 ],
                 "involved_cats": {
                     "s_c0": {
@@ -3887,37 +3719,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l offers the dolphins some of the patrol's fish catch. Good relations with the dolphins are more important than a few fish. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} surprised to see the dolphins offering a few soggy herbs in return, and {PRONOUN/p_l/subject} {VERB/p_l/accept/accepts} them with gratitude and grace."
-                ],
-                "exp_gained": 5,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from appreciated cat_to keeping up good relations with the local dolphins."
-                        }
-                    }
-                ],
-                "supply": [
-                    {
-                        "type": "random_herbs",
-                        "adjust": "increase_medium"
-                    }
-                ]
-            },
-            {
-                "frequency": 1,
-                "strings": [
+                    "p_l offers the dolphins some of the patrol's fish catch. Good relations with the dolphins are more important than a few fish. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} surprised to see the dolphins offering a few soggy herbs in return, and {PRONOUN/p_l/subject} {VERB/p_l/accept/accepts} them with gratitude.",
                     "p_l gives the dolphins a few of the patrol's fish and is surprised and grateful when {PRONOUN/p_l/subject} {VERB/p_l/receive/receives} some useful herbs in return for the medicine cat den."
                 ],
                 "exp_gained": 5,
@@ -3943,6 +3745,10 @@
                     {
                         "type": "random_herbs",
                         "adjust": "increase_medium"
+                    },
+                    {
+                        "type": "freshkill",
+                        "adjust": "increase_tiny"
                     }
                 ]
             }
@@ -4074,7 +3880,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "p_l brings back the ocean's bounty to camp. A wonderful and easy catch!"
+                    "p_l brings back the ocean's bounty to camp. It seems like a wonderful and easy catch!"
                 ],
                 "exp_gained": 0,
                 "condition": [
@@ -4197,24 +4003,7 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 very carefully walks to the water's edge and waits for {PRONOUN/s_c0/poss} chance. When the fish is near, {PRONOUN/s_c0/subject} {VERB/s_c0/hook/hooks} it out of the water with {PRONOUN/s_c0/poss} claws. More fresh-kill!"
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": ["any"]
-                    }
-                },
-                "exp_gained": 10,
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_medium"
-                    }
-                ]
-            },
-            {
-                "frequency": 1,
-                "strings": [
+                    "s_c0 very carefully walks to the water's edge and waits for {PRONOUN/s_c0/poss} chance. When the fish is near, {PRONOUN/s_c0/subject} {VERB/s_c0/hook/hooks} it out of the water with {PRONOUN/s_c0/poss} claws. More fresh-kill!",
                     "s_c0 pads closer to the water's edge, careful to keep {PRONOUN/s_c0/poss} shadow away from the water. The fish doesn't seem to notice {PRONOUN/s_c0/object} and darts too close. s_c0's paw flashes into the water and the fish flops onto the rock. {PRONOUN/s_c0/subject/CAP} {VERB/s_c0/kill/kills} it and happily {VERB/s_c0/carry/carries} it back to camp."
                 ],
                 "involved_cats": {
@@ -4266,152 +4055,13 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "The patrol moves too suddenly. The flickering shadow causes the fish to quickly vanish into murkier water and they end up only catching a couple minnows later on."
+                    "The patrol moves too suddenly. The flickering shadow causes the fish to quickly vanish into murkier water. The only catch that day ends up being a couple b_tp_a_p."
                 ],
                 "exp_gained": 0,
                 "supply": [
                     {
                         "type": "freshkill",
                         "adjust": "increase_tiny"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "event_id": "bch_hunt_stingray1",
-        "types": [
-            "hunting"
-        ],
-        "frequency": 4,
-        "location": [
-            "beach"
-        ],
-        "season": [
-            "newleaf"
-        ],
-        "required_cat_types": {
-            "patrol_cats": [
-                3,
-                6
-            ],
-            "normal adult": [
-                1,
-                5
-            ],
-            "apprentice": [
-                1,
-                5
-            ]
-        },
-        "involved_cats": {
-            "r_c1": {
-                "status": [
-                    "apprentice"
-                ]
-            }
-        },
-        "chance_of_success": 50,
-        "patrol_art": "hunt_general_intro",
-        "intro_strings": [
-            "r_c1 spots a flat pancake of an animal, trapped in the tide pools, and flips it out from its sanctuary, mocking it as it flops gasping for water on the rocks."
-        ],
-        "decline_strings": [
-            "The stingray, much more capable of movement than r_c1 thought, flops back into the tide pool and out of reach."
-        ],
-        "success_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l waves a tail across r_c1's path, stopping {PRONOUN/r_c1/object} with a stern stare. Remember that the suffocating stingray still has its barbs. It's not a joking matter. r_c1 nods and apologizes. Every hunt deserves respect."
-                ],
-                "exp_gained": 30,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "r_c1"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "comfort"
-                        ],
-                        "amount": -8,
-                        "log": {
-                            "cats_from": "cat_from was embarrassed when cat_to had to scold {PRONOUN/cat_from/object} into taking a stingray seriously."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "r_c1"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust",
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from appreciated cat_to warned {PRONOUN/cat_from/object} to be careful around a stingray."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "r_c1"
-                        ],
-                        "cats_from": [
-                            "p_l"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": -8,
-                        "log": {
-                            "cats_from": "cat_from wasn't happy with cat_to for mocking a stingray."
-                        }
-                    }
-                ],
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_medium"
-                    }
-                ]
-            }
-        ],
-        "fail_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "Confident of {PRONOUN/r_c1/poss} success, r_c1 pounces on the struggling stingray — only to feel a sharp, deep pain in {PRONOUN/r_c1/poss} side where the stingray's barb hits home."
-                ],
-                "exp_gained": 0,
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_medium"
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "r_c1"
-                        ],
-                        "condition": [
-                            "small_cut",
-                            "venom_sickness"
-                        ],
-                        "scar_pool_override": [
-                            "QUILLSIDE"
-                        ],
-                        "scar_history": "m_c was permanently marked by the barb of a stingray as an apprentice — but {PRONOUN/m_c/subject} survived.",
-                        "death_history": "m_c died from the strike of a stingray encountered on a hunt as a foolish apprentice."
                     }
                 ]
             }
@@ -5252,7 +4902,10 @@
                         "cats_from": ["p_l"],
                         "cats_to": ["r_c1"],
                         "mutual": false,
-                        "constraints": ["-mentor/app"]
+                        "constraints": [
+                            "-mentor/app",
+                            "-littermates"
+                        ]
                     }
                 ],
                 "exp_gained": 20,
@@ -5299,6 +4952,53 @@
                             "p_l"
                         ],
                         "mutual": false,
+                        "values": [
+                            "like",
+                            "trust"
+                        ],
+                        "amount": -5,
+                        "log": {
+                            "cats_from": "cat_to didn't want to confide {PRONOUN/cat_to/poss} training troubles in {PRONOUN/cat_to/poss} older sibling cat_from."
+                        }
+                    }
+                ],
+                "supply": [
+                    {
+                        "type": "freshkill",
+                        "adjust": "increase_tiny"
+                    }
+                ]
+            },
+            {
+                "frequency": 4,
+                "relationship_constraint": [
+                    {
+                        "cats_from": [
+                            "r_c1"
+                        ],
+                        "cats_to": [
+                            "p_l"
+                        ],
+                        "mutual": false,
+                        "constraints": [
+                            "envies",
+                            "-confides_in"
+                        ]
+                    }
+                ],
+                "strings": [
+                    "r_c1 stiffens, obviously uncomfortable with the question. p_l drops the subject eventually and they both try to concentrate on the hunt, which turns out just as unproductive."
+                ],
+                "exp_gained": 0,
+                "relationship_changes": [
+                    {
+                        "cats_to": [
+                            "r_c1"
+                        ],
+                        "cats_from": [
+                            "p_l"
+                        ],
+                        "mutual": true,
                         "values": [
                             "like",
                             "trust"
@@ -5823,6 +5523,20 @@
             },
             {
                 "frequency": 4,
+                "involved_cats": {
+                    "s_c0": {
+                        "prior_abbreviation": ["any"],
+                        "stat": {
+                            "trait": [
+                                "-responsible",
+                                "-calm",
+                                "-strict",
+                                "-thoughtful",
+                                "-wise"
+                            ]
+                        }
+                    }
+                },
                 "required_cat_types": {
                     "patrol_cats": [
                         2,
@@ -5830,51 +5544,13 @@
                     ]
                 },
                 "strings": [
-                    "Together, they collect a b_tp_a_s, a couple b_tp_dl_p, an old b_mp_a_s and two b_tp_a_p. It should be a great patrol, returning with so much prey — but r_c0 is acting obnoxious and {PRONOUN/r_c0/poss} sibling has little time or patience for it."
+                    "Together, they collect a b_tp_a_s, a couple b_tp_dl_p, an old b_mp_a_s and two b_tp_a_p. It should be a great patrol, returning with so much prey — but s_c0 is acting obnoxious and making {PRONOUN/r_c0/poss} kin's patience run dry."
                 ],
                 "exp_gained": 20,
                 "relationship_changes": [
                     {
                         "cats_to": [
-                            "r_c0"
-                        ],
-                        "cats_from": [
-                            "p_l"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "like",
-                            "respect"
-                        ],
-                        "amount": -8,
-                        "log": {
-                            "cats_from": "cat_to acted obnoxious during a hunt and cat_from lost {PRONOUN/cat_from/poss} patience."
-                        }
-                    }
-                ],
-                "supply": [
-                    {
-                        "type": "freshkill",
-                        "adjust": "increase_large"
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "required_cat_types": {
-                    "patrol_cats": [
-                        3,
-                        6
-                    ]
-                },
-                "strings": [
-                    "Together, they collect a b_tp_a_s, a couple b_tp_dl_p, an old b_mp_a_s and two b_tp_a_p. It should be a great patrol, returning with so much prey — but r_c0 is acting obnoxious and {PRONOUN/r_c0/poss} siblings have little time or patience for it."
-                ],
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "r_c0"
+                            "s_c0"
                         ],
                         "cats_from": [
                             "patrol_cats"

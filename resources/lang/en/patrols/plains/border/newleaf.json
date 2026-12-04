@@ -83,7 +83,7 @@
                         "values": [
                             "respect"
                         ],
-                        "amount": 15,
+                        "amount": 10,
                         "log": {
                             "cats_from": "cat_from learned about running endurance from cat_to."
                         }
@@ -119,7 +119,8 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "patrol_cats"
+                            "patrol_cats",
+                            "high_aggress"
                         ],
                         "mutual": false,
                         "values": [
@@ -177,7 +178,7 @@
                         ],
                         "amount": 10,
                         "log": {
-                            "cats_from": "cat_to noticed that cat_from was struggling on patrol and decided to take the patrol back to camp early."
+                            "cats_from": "cat_to noticed that cat_from was struggling on patrol and decided to return to camp early."
                         }
                     }
                 ],
@@ -222,7 +223,7 @@
                         "cats": [
                             "s_c0"
                         ],
-                        "history": "This cat was killed after continuing to patrol the far border while injured by a young, inexperienced cougar."
+                        "history": "This cat was killed by a cougar after continuing to patrol the far border while injured."
                     }
                 ]
             }

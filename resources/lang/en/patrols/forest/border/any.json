@@ -88,13 +88,10 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "s_c0 sets out to separate truth from rumor. There are fresh tracks in the mud under the canopy, but they're smaller than s_c0 expected. To confirm {PRONOUN/s_c0/poss} theory, {PRONOUN/s_c0/subject} {VERB/s_c0/stake/stakes} out the sett itself, and when the beast pokes its head out at night, {PRONOUN/s_c0/subject}{VERB/s_c0/'re/'s} able to confirm it's a juvenile — young and inexperienced. s_c0 pads quietly back to camp with the intel."
+                    "p_l sets out to separate truth from rumor. There are fresh tracks in the mud under the canopy, but they're smaller than p_l expected. To confirm {PRONOUN/p_l/poss} theory, {PRONOUN/p_l/subject} {VERB/p_l/stake/stakes} out the sett itself, and when the beast pokes its head out at night, {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} able to confirm it's a juvenile — young and inexperienced. p_l pads quietly back to camp with the intel."
                 ],
                 "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
+                    "p_l": {
                         "stat": {
                             "trait": [
                                 "responsible",
@@ -468,7 +465,7 @@
                         ],
                         "amount": -10,
                         "log": {
-                            "cats_from": "cat_from watched cat_to do something risky and mouse-brained on patrol."
+                            "cats_from": "cat_from watched cat_to recklessly poke {PRONOUN/s_c0/poss} head into a badger sett."
                         }
                     }
                 ]
@@ -517,1280 +514,6 @@
         ]
     },
     {
-        "event_id": "fst_bord_dog1",
-        "types": [
-            "border"
-        ],
-        "frequency": 2,
-        "location": [
-            "forest"
-        ],
-        "required_cat_types": {
-            "patrol_cats": [
-                1,
-                1
-            ]
-        },
-        "chance_of_success": 30,
-        "patrol_art": "cat_sprites/gen_bord_dog_Wr",
-        "intro_strings": [
-            "p_l tracks the scent of a large dog, wandering along the edge of the Clan's territory."
-        ],
-        "decline_strings": [
-            "p_l decides not to pursue such a dangerous creature, especially seeing as it hasn't crossed the border."
-        ],
-        "success_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l bolts back to camp, yowling a warning!"
-                ],
-                "exp_gained": 40,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust",
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from heard about cat_to's encounter with a dog."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l sets up an ambush for the wandering dog, bloodying its snout and leading it on a wild chasing dance across the border and out of c_n territory."
-                ],
-                "involved_cats": {
-                    "p_l": {
-                        "stat": {
-                            "skill": [
-                                "FIGHTER,3"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 40,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust",
-                            "respect"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from heard how cat_to took on a huge dog single-pawed!"
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "{PRONOUN/p_l/subject/CAP} {VERB/p_l/don't/doesn't} feel like {PRONOUN/p_l/subject} {VERB/p_l/have/has} anything like the skill or power, but p_l would give {PRONOUN/p_l/poss} life for c_n, charging in to courageously lead the dog away from c_n territory. Each booming bark has to be the herald of {PRONOUN/p_l/poss} doom, each rancid breath the last thing {PRONOUN/p_l/subject}'ll ever smell, but somehow, eventually, limbs and lungs burning, {PRONOUN/p_l/subject} {VERB/p_l/leap/leaps} to refuge."
-                ],
-                "involved_cats": {
-                    "p_l": {
-                        "stat": {
-                            "trait": [
-                                "ambitious",
-                                "compassionate",
-                                "confident",
-                                "faithful",
-                                "fierce",
-                                "loving",
-                                "loyal",
-                                "responsible",
-                                "righteous"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 40,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "trust",
-                            "respect"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from heard how cat_to risked {PRONOUN/cat_to/poss} life to lead a huge dog away from the Clan's territory."
-                        }
-                    }
-                ]
-            }
-        ],
-        "fail_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l would give {PRONOUN/p_l/poss} life to protect c_n, and as {PRONOUN/p_l/subject} {VERB/p_l/charge/charges} past the huge dog to lead it far, far from c_n, {PRONOUN/p_l/subject} {VERB/p_l/accept/accepts} it. Fear gives {PRONOUN/p_l/object} speed, but it only takes one successful hit. Miraculously {PRONOUN/p_l/subject} {VERB/p_l/fly/flies} out of the dog's jaws while it shakes {PRONOUN/p_l/object}, landing in a refuge. p_l is injured, desperate, and terrified — but {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} alive."
-                ],
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to was nearly killed leading a large dog away from the Clan's territory."
-                        }
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "p_l"
-                        ],
-                        "condition": [
-                            "big_bite_injury"
-                        ],
-                        "scar_history": "m_c was scarred while defending the Clan against a dog.",
-                        "death_history": "m_c died of injuries inflicted by a large dog."
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "p_l would give {PRONOUN/p_l/poss} life to protect c_n. As {PRONOUN/p_l/subject} {VERB/p_l/lead/leads} the huge dog away from the Clan, in {PRONOUN/p_l/poss} heart, {PRONOUN/p_l/subject} {VERB/p_l/accept/accepts} that's what {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} doing. As darkness closes in around {PRONOUN/p_l/object} and the dog's jaws descend again, p_l tries to sink {PRONOUN/p_l/poss} claws into its face, and hopes desperately that {PRONOUN/p_l/subject} led it far enough."
-                ],
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from heard about cat_to's noble sacrifice to save the Clan from a large dog."
-                        }
-                    }
-                ],
-                "death": [
-                    {
-                        "cats": [
-                            "p_l"
-                        ],
-                        "history": "m_c died to keep c_n safe from a large dog."
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "event_id": "fst_bord_dog2",
-        "types": [
-            "border"
-        ],
-        "frequency": 2,
-        "location": [
-            "forest"
-        ],
-        "required_cat_types": {
-            "patrol_cats": [
-                2,
-                6
-            ],
-            "normal adult": [
-                2,
-                6
-            ],
-            "apprentice": [
-                -1,
-                2
-            ]
-        },
-        "chance_of_success": 40,
-        "patrol_art": "cat_sprites/gen_bord_dogscent_Wr",
-        "intro_strings": [
-            "The patrol tracks the scent of a large dog, wandering along the edge of the Clan's territory."
-        ],
-        "decline_strings": [
-            "The patrol decides not to pursue such a dangerous creature, especially seeing as it hasn't crossed the border."
-        ],
-        "success_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "The patrol shadows the dog, sending a message back to warn camp. It's an exhausting and stressful day, but by the time night falls, they've confirmed that the dog is leaving the local area, and the patrol has assured c_n's safety."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to and {PRONOUN/cat_to/poss} patrol tracked a large dog on patrol."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "The patrol gathers their courage and valiantly tries to lead the dog away. With such a small group of cats, they can only lead it a short distance, but it's better than nothing."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to and {PRONOUN/cat_to/poss} patrol tried to lead a large dog away from the territory."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 sets up a careful ambush ahead of the dog, and the surprising, darting attack bloodies the dog's flank, dissuading it from heading further into c_n territory."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "FIGHTER,3"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to ambushed a large dog on patrol."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_to ambushed and drove off a huge dog before cat_from's eyes."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 selflessly takes the lion's share of the run the patrol leads the dog on, exhausting {PRONOUN/s_c0/object} almost to the point of danger but leading the dog far away from c_n borders. {PRONOUN/s_c0/poss/CAP} Clanmates support {PRONOUN/s_c0/object} on the long walk home once it's all over, their purrs mixing with s_c0's exhausted pants."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "RUNNER,1"
-                            ],
-                            "trait": [
-                                "compassionate",
-                                "confident",
-                                "faithful",
-                                "fierce",
-                                "loving",
-                                "loyal",
-                                "responsible",
-                                "righteous"
-                            ],
-                            "must_have_both": false
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to led a large dog off Clan territory on patrol."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_to led a big dog off Clan territory on patrol with cat_from."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "They decide that no cat is going to be surprised by this predator again. The patrol shadows the dog, sending a message to warn camp. With enough cats to keep watch, rest, track, and send messages forward and back from camp, c_n is kept safe from the wandering dog."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to was on the patrol that saved the Clan from a large dog."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 1,
-                "strings": [
-                    "The patrol gathers their courage and valiantly drives away the dog. Together, working as one, and with all the strength of StarClan behind them, the patrol presses the dog. By keeping up a series of small skirmishes through the entire day, they drive it all the way off c_n territory."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to was on the patrol that bravely drove a large dog off the territory."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 has just enough time to yell out a plan, leading the whole large patrol in a skillful battle maneuver against the dog that protects the cats from the chance of injury. The dog tucks tail and runs for more friendly lands."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "FIGHTER,3",
-                                "CLEVER,2",
-                                "INSIGHTFUL,2"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to and {PRONOUN/cat_to/poss} patrol drove off a large dog."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "like"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from was impressed by cat_to's battle tactics in a fight against a large dog."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 selflessly {VERB/s_c0/throw/throws} {PRONOUN/s_c0/self} into the fight, and every time the dog tries to grab at {PRONOUN/s_c0/poss} Clanmates, {PRONOUN/s_c0/subject}{VERB/s_c0/'re/'s} there with claws, fur puffed out to twice {PRONOUN/s_c0/poss} normal size. With s_c0 defending them, the patrol drives the dog off, yowling triumphantly."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "trait": [
-                                "compassionate",
-                                "confident",
-                                "faithful",
-                                "fierce",
-                                "loving",
-                                "loyal",
-                                "responsible",
-                                "righteous"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 20,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": 10,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to and {PRONOUN/cat_to/poss} patrol drove off a large dog."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "like"
-                        ],
-                        "amount": 15,
-                        "log": {
-                            "cats_from": "cat_from was impressed by cat_to's bravery in a fight against a large dog."
-                        }
-                    }
-                ]
-            }
-        ],
-        "fail_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "The patrol tries to keep watch on the dog from a distance, but it spots the cats and they have to scatter. Everyone escapes just fine, but they lose track of the dog. It could be anywhere still out there, lurking, waiting to attack."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to's patrol failed to drive off a dog."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 tries to take the lion's share of the effort to lead the dog away, but {PRONOUN/s_c0/poss} strength fails {PRONOUN/s_c0/object} — the rest of the patrol needs to rescue {PRONOUN/s_c0/object}, cutting short the results of the patrol. Instead, everyone knows the dog could still be lurking on {PRONOUN/s_c0/poss} borders."
-                ],
-                "exp_gained": 0,
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": ["-RUNNER,1"],
-                            "trait": [
-                                "ambitious",
-                                "bloodthirsty",
-                                "troublesome",
-                                "vengeful"
-                            ]
-                        }
-                    }
-                },
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_to was the reason cat_from and {PRONOUN/cat_from/poss} patrol were unable to lead a dog off Clan territory."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to's patrol failed to lead a dog off the territory."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "The patrol tries to keep watch on the dog from a distance, but it spots the cats and they have to scatter. It's not as bad as it could've been though: r_c0 manages to keep track of the dog's position, and it doesn't come any further into c_n territory."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to and {PRONOUN/cat_to/poss} patrol weren't able to drive off a dog."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 tries to protect {PRONOUN/s_c0/poss} Clanmates, but it gets in the way of the attack. Without everyone committed to driving the dog off, the patrol has to fall back, but they do so in good order."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "trait": [
-                                "nervous",
-                                "compassionate",
-                                "thoughtful",
-                                "careful",
-                                "faithful",
-                                "loving",
-                                "loyal",
-                                "sincere"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to and {PRONOUN/cat_to/poss} patrol weren't able to drive off a dog."
-                        }
-                    },
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust",
-                            "like"
-                        ],
-                        "amount": -10,
-                        "log": {
-                            "cats_from": "cat_to's excessive caution caused cat_from and {PRONOUN/cat_from/poss} patrol to lose a fight."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "The patrol tries to lead the dog away from the Clan's borders, but with so few cats it's impossible to cover each other's backs. r_c0 falls to the dog as the rest of the patrol runs for their lives back to camp, terrified out of their pelts and mourning their Clanmate."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": -10,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to failed to save {PRONOUN/cat_to/poss} Clanmate on a patrol with a dog."
-                        }
-                    }
-                ],
-                "death": [
-                    {
-                        "cats": [
-                            "r_c0"
-                        ],
-                        "history": "m_c died to keep the Clan safe from a large dog."
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "The patrol tries bravely to lead the dog away from c_n borders, but with so few cats it's impossible to cover each other's backs. r_c0 gets caught while running and it's all the rest of the patrol can do to distract the dog long enough to get r_c0 to safety."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        2,
-                        3
-                    ]
-                },
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to and {PRONOUN/cat_to/poss} patrol failed to lead a dog away from the Clan's territory."
-                        }
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "r_c0"
-                        ],
-                        "condition": [
-                            "big_bite_injury"
-                        ],
-                        "scar_history": "m_c was scarred while defending the Clan against a dog.",
-                        "death_history": "m_c died of injuries inflicted by a large dog."
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "With so many cats all working as one, the dog starts to get beaten back. But just as the tide of the fight seems about to turn, one lucky strike hits r_c0, and those vicious jaws take {PRONOUN/r_c0/object} to StarClan."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to and {PRONOUN/cat_to/poss} patrol weren't able to drive off a dog."
-                        }
-                    }
-                ],
-                "death": [
-                    {
-                        "cats": [
-                            "r_c0"
-                        ],
-                        "history": "m_c died to keep the Clan safe from a large dog."
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "The patrol fights bravely, but you only need to be unlucky once. r_c0 gets taken out of the fight with one snap of the beast's huge jaws. The rest of the patrol rallies to defend {PRONOUN/r_c0/object}, and r_c0 is safely helped back to camp, where the medicine cat den awaits."
-                ],
-                "required_cat_types": {
-                    "normal adult": [
-                        4,
-                        6
-                    ]
-                },
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "clan"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard that cat_to and {PRONOUN/cat_to/poss} patrol weren't able to drive off a dog."
-                        }
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "r_c0"
-                        ],
-                        "condition": [
-                            "big_bite_injury"
-                        ],
-                        "scar_history": "m_c was scarred while defending the Clan against a dog.",
-                        "death_history": "m_c died of injuries inflicted by a large dog."
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "event_id": "fst_bord_smalldog1",
-        "types": [
-            "border"
-        ],
-        "frequency": 3,
-        "location": [
-            "forest"
-        ],
-        "required_cat_types": {
-            "patrol_cats": [
-                1,
-                1
-            ]
-        },
-        "chance_of_success": 60,
-        "patrol_art": "cat_sprites/gen_bord_smalldog_WrWr",
-        "intro_strings": [
-            "p_l comes across a small dog."
-        ],
-        "decline_strings": [
-            "p_l decides not to pursue the dog."
-        ],
-        "success_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l hisses at the dog, warning it off. It skitters back, yapping loudly but headed in the right direction. Maybe {PRONOUN/p_l/subject} should add dog herding to {PRONOUN/p_l/poss} list of accomplishments?",
-                    "p_l unsheathes {PRONOUN/p_l/poss} claws, puffs {PRONOUN/p_l/poss} fur out as far as it'll go, gathers {PRONOUN/p_l/poss} courage, and drives the small dog from the border."
-                ],
-                "exp_gained": 10
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l unleashes all {PRONOUN/p_l/poss} battle experience, darting this way and that, ripping chunks of dog fur out as {PRONOUN/p_l/subject} {VERB/p_l/drive/drives} it into the distance."
-                ],
-                "involved_cats": {
-                    "p_l": {
-                        "stat": {
-                            "skill": [
-                                "FIGHTER,1"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 10,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "values": [
-                            "respect"
-                        ],
-                        "mutual": false,
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to drove off a dog."
-                        }
-                    }
-                ]
-            }
-        ],
-        "fail_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "All p_l's attempts to drive the small dog off only send it into greater and greater fits of excitement, until the only thing to do is wait miserably and humiliated in a safe spot until the beast calms down."
-                ],
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "values": [
-                            "respect"
-                        ],
-                        "mutual": false,
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to couldn't drive off a tiny dog."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "The animal is far more tenacious than p_l ever expected, and once the fight starts, there's no escaping from it. As p_l's world goes dark, {PRONOUN/p_l/subject} {VERB/p_l/have/has} {PRONOUN/p_l/poss} fangs sunk in the dog's throat. At least {PRONOUN/p_l/subject}'ll take the beast with {PRONOUN/p_l/object}."
-                ],
-                "exp_gained": 0,
-                "death": [
-                    {
-                        "cats": [
-                            "p_l"
-                        ],
-                        "history": "This cat was killed in a fight with a small dog, but {PRONOUN/m_c/subject} took the dog out with {PRONOUN/m_c/object}."
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "Small, yappy, but... still a dog. p_l peers down from the tree where the animal has pinned {PRONOUN/p_l/object}, wincing in pain. {PRONOUN/p_l/subject/CAP} won't underestimate these ugly creatures again."
-                ],
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "p_l"
-                        ],
-                        "cats_from": [
-                            "some_clan"
-                        ],
-                        "values": [
-                            "respect"
-                        ],
-                        "mutual": false,
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from heard about how cat_to couldn't drive off a tiny dog."
-                        }
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "p_l"
-                        ],
-                        "condition": [
-                            "small_bite_injury"
-                        ],
-                        "scar_history": "m_c got a scar from a fight with a small dog, but {PRONOUN/m_c/subject} always {VERB/m_c/say/says} it was a huge dog.",
-                        "death_history": "m_c died of injuries inflicted by a small dog."
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "event_id": "fst_bord_smalldog2",
-        "types": [
-            "border"
-        ],
-        "frequency": 3,
-        "location": [
-            "forest"
-        ],
-        "required_cat_types": {
-            "patrol_cats": [
-                2,
-                6
-            ]
-        },
-        "chance_of_success": 60,
-        "patrol_art": "cat_sprites/gen_bord_smalldog_WrWr",
-        "intro_strings": [
-            "The patrol comes across a small dog, right on the border of c_n territory."
-        ],
-        "decline_strings": [
-            "p_l decides not to pursue the dog, instead cutting the patrol short to head back to camp and report it."
-        ],
-        "success_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "p_l hisses at the small dog, and the rest of {PRONOUN/p_l/poss} small team back {PRONOUN/p_l/object} up. The dog skitters back, yapping loudly, apparently shocked by the display, and the patrol breaks out into yowls and caterwauls, screaming until the small beast's nerve breaks, and it runs from the c_n border into the distance.",
-                    "The patrol paces towards the small dog, claws out, fur up, backed up with the courage of their Clanmates. The dog breaks into a barking fit, but that's their opportunity to attack, covering each other as they push the creature away from their lands.",
-                    "Mobbed by cats and near blind with the blood in its eyes, the dog flees from c_n, yelping pitifully."
-                ],
-                "exp_gained": 10,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "patrol_cats"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_to and cat_from drove off a small dog on patrol together."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "strings": [
-                    "s_c0 calls out a battle plan, and the cats flow into it, carefully covering each other and driving the dog backwards until its nerve breaks, it tucks tail, and it runs from c_n territory headed deep into the wilderness."
-                ],
-                "involved_cats": {
-                    "s_c0": {
-                        "prior_abbreviation": [
-                            "any"
-                        ],
-                        "stat": {
-                            "skill": [
-                                "FIGHTER,1",
-                                "CLEVER,1",
-                                "INSIGHTFUL,1"
-                            ]
-                        }
-                    }
-                },
-                "exp_gained": 10,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "s_c0"
-                        ],
-                        "cats_from": [
-                            "patrol_cats"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "respect",
-                            "trust"
-                        ],
-                        "amount": 5,
-                        "log": {
-                            "cats_from": "cat_from was impressed by cat_to's battle tactics in a fight with a small dog."
-                        }
-                    }
-                ]
-            }
-        ],
-        "fail_outcomes": [
-            {
-                "frequency": 4,
-                "strings": [
-                    "All r_c0's attempts to drive the small dog off only send it into greater and greater fits of excitement, until the only thing to do is wait exasperatedly in a safe spot until the beast calms down."
-                ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0
-            },
-            {
-                "frequency": 3,
-                "strings": [
-                    "The dog gets a lucky hit in on r_c0, though together all the cats are still able to drive it off successfully."
-                ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "condition": [
-                    {
-                        "cats": [
-                            "r_c0"
-                        ],
-                        "condition": [
-                            "small_bite_injury"
-                        ],
-                        "scar_history": "m_c got a scar from a fight with a small dog, but {PRONOUN/m_c/subject} always {VERB/m_c/say/says} it was a huge dog.",
-                        "death_history": "m_c died of injuries inflicted by a small dog."
-                    }
-                ]
-            }
-        ]
-    },
-    {
         "event_id": "fst_bord_flatwoods1",
         "types": [
             "border"
@@ -1816,8 +539,11 @@
                 -1
             ]
         },
+        "involved_cats": {
+            "r_c0": {}
+        },
         "chance_of_success": 50,
-        "patrol_art": "hal/flatwoods",
+        "patrol_art": "cat_sprites/gen_running_ApAp",
         "intro_strings": [
             "Padding through the forest at night on a dare, the apprentices gasp as light streaks across the sky. A StarClan cat has fallen!"
         ],
@@ -1827,13 +553,10 @@
         "success_outcomes": [
             {
                 "frequency": 4,
+                "outcome_art": "halloween/hal_flatwoods",
                 "strings": [
-                    "Scrambling up the hill, r_c1 shoves r_c2 up a slightly too big step, both of them panting eagerly as they run. The mist swirls around them, stinking strangely as they search for the StarClan cat, until r_c2 bumps into a huge pillar that blinks down with slow, glowing red eyes."
+                    "Scrambling up the hill, p_l shoves r_c0 up a slightly too big step, both of them panting eagerly as they run. The mist swirls around them, stinking strangely as they search for the StarClan cat, until r_c0 bumps into a huge pillar that blinks down with slow, glowing red eyes."
                 ],
-                "involved_cats": {
-                    "r_c1": {},
-                    "r_c2": {}
-                },
                 "exp_gained": 0
             }
         ],
@@ -1841,11 +564,8 @@
             {
                 "frequency": 4,
                 "strings": [
-                    "r_c2 gets stuck on a big stone step as the apprentices try to scramble uphill. By the time they climb up, only the dissipating, strangely-scented mist says that anything magical passed through here at all."
+                    "r_c0 gets stuck on a big stone step as the apprentices try to scramble uphill. By the time they reach the top, only the dissipating, strangely-scented mist says that anything magical passed through here at all."
                 ],
-                "involved_cats": {
-                    "r_c2": {}
-                },
                 "exp_gained": 0
             }
         ]
@@ -1872,7 +592,7 @@
             "r_c0": {}
         },
         "chance_of_success": 50,
-        "patrol_art": "hal/bigfoot",
+        "patrol_art": "backgrounds/fst_canopy",
         "intro_strings": [
             "As the patrol pads along the border, r_c0 nearly topples over, falling into a footprint twice as wide and three times as long as {PRONOUN/r_c0/subject} {VERB/r_c0/are/is}."
         ],
@@ -1882,6 +602,7 @@
         "success_outcomes": [
             {
                 "frequency": 4,
+                "outcome_art": "halloween/hal_bigfoot",
                 "strings": [
                     "The border patrol is immediately diverted to tracking this new unknown — with feet the size of a small dog, c_n needs to know what this thing is. It takes every bit of their talents at tracking through the woods, but the cats catch a glimpse of a giant, furred Twoleg, crossing a distant clearing and disappearing forever."
                 ],
@@ -1917,7 +638,7 @@
             ]
         },
         "chance_of_success": 40,
-        "patrol_art": "hal/doverdemon",
+        "patrol_art": "halloween/hal_doverdemon",
         "intro_strings": [
             "As p_l is out alone, {PRONOUN/p_l/subject} {VERB/p_l/spot/spots} something out of the corner of {PRONOUN/p_l/poss} eye; spindly, long, and partially hidden by the undergrowth of the forest."
         ],
@@ -1979,6 +700,9 @@
                 -1
             ]
         },
+        "involved_cats": {
+            "r_c0": {}
+        },
         "chance_of_success": 30,
         "patrol_art": "backgrounds/fst_canopy",
         "intro_strings": [
@@ -1994,9 +718,6 @@
                 "strings": [
                     "r_c0's pupils dilate as a ray of sunlight illuminates the bear's russet pelt. r_c0 realizes with alarm that it's a brown bear. The patrol slinks away without incident and c_n's leader warns patrols to stay away from the area."
                 ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
                 "exp_gained": 10
             },
             {
@@ -2028,7 +749,8 @@
                         ],
                         "stat": {
                             "skill": [
-                                "FIGHTER,2"
+                                "FIGHTER,2",
+                                "DARK,2"
                             ]
                         }
                     }
@@ -2068,7 +790,8 @@
                         ],
                         "stat": {
                             "skill": [
-                                "FIGHTER,3"
+                                "FIGHTER,3",
+                                "DARK,3"
                             ]
                         }
                     }
@@ -2129,75 +852,11 @@
         "fail_outcomes": [
             {
                 "frequency": 4,
-                "outcome_art": "cat_sprites/gen_foundscent_WrRg",
+                "outcome_art": "cat_sprites/gen_crouching_Wr",
                 "strings": [
-                    "r_c0 fails to identify its scent before the bear disappears further into the woods."
+                    "p_l fails to identify its scent before the bear disappears further into the woods.",
+                    "p_l freezes at the sight of the enormous bear and cannot tell what kind it is before it moves on."
                 ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "r_c0"
-                        ],
-                        "cats_from": [
-                            "some_clan",
-                            "high_aggress"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "like",
-                            "respect"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from wished cat_to had the guts to at least identify a bear on patrol."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 4,
-                "outcome_art": "cat_sprites/gen_anxiouslookup_Wr",
-                "strings": [
-                    "r_c0 freezes at the sight of the enormous bear and cannot tell what kind it is before it moves on."
-                ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
-                "exp_gained": 0,
-                "relationship_changes": [
-                    {
-                        "cats_to": [
-                            "r_c0"
-                        ],
-                        "cats_from": [
-                            "some_clan",
-                            "high_aggress"
-                        ],
-                        "mutual": false,
-                        "values": [
-                            "like",
-                            "respect"
-                        ],
-                        "amount": -5,
-                        "log": {
-                            "cats_from": "cat_from wished cat_to had the guts to at least identify a bear on patrol."
-                        }
-                    }
-                ]
-            },
-            {
-                "frequency": 3,
-                "outcome_art": "cat_sprites/gen_scared_Wr",
-                "strings": [
-                    "r_c0 creeps closer to identify the beast but is spotted. With a roar, the black bear swipes at {PRONOUN/r_c0/object}, sending r_c0 tumbling across the leaf litter. {PRONOUN/r_c0/subject/CAP} {VERB/r_c0/scramble/scrambles} to {PRONOUN/r_c0/poss} feet, and p_l rushes to help {PRONOUN/r_c0/object} to safety. Thankfully, the bear is uninterested in finishing the job and lumbers away."
-                ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
                 "exp_gained": 0,
                 "relationship_changes": [
                     {
@@ -2205,45 +864,28 @@
                             "p_l"
                         ],
                         "cats_from": [
-                            "r_c0"
+                            "patrol_cats",
+                            "high_aggress"
                         ],
                         "mutual": false,
                         "values": [
-                            "comfort",
-                            "trust"
+                            "like",
+                            "respect"
                         ],
-                        "amount": 10,
+                        "amount": -5,
                         "log": {
-                            "cats_from": "cat_from was grateful that cat_to helped {PRONOUN/cat_from/object} flee from a black bear."
+                            "cats_from": "cat_from wished cat_to had the guts to at least identify a bear on patrol."
                         }
-                    }
-                ],
-                "condition": [
-                    {
-                        "cats": [
-                            "r_c0"
-                        ],
-                        "condition": [
-                            "claw_wound",
-                            "mangled_leg",
-                            "mangled_tail",
-                            "torn_pelt",
-                            "broken_bone"
-                        ],
-                        "scar_history": "m_c was scarred after being mauled by a black bear.",
-                        "death_history": "m_c was killed by their injuries after being mauled by a black bear."
                     }
                 ]
             },
             {
                 "frequency": 3,
-                "outcome_art": "cat_sprites/gen_scared_Wr",
+                "outcome_art": "cat_sprites/gen_hunt_fail_Wr",
                 "strings": [
+                    "r_c0 creeps closer to identify the beast but is spotted. With a roar, the black bear swipes at {PRONOUN/r_c0/object}, sending r_c0 tumbling across the leaf litter. {PRONOUN/r_c0/subject/CAP} {VERB/r_c0/scramble/scrambles} to {PRONOUN/r_c0/poss} feet, and p_l rushes to help {PRONOUN/r_c0/object} to safety. Thankfully, the bear is uninterested in finishing the job and lumbers away.",
                     "r_c0 sneaks towards the bear to try to identify it. Before {PRONOUN/r_c0/subject} {VERB/r_c0/know/knows} it, {PRONOUN/r_c0/subject} {VERB/r_c0/are/is} snout to snout with an angry, slobbering brown bear who swings its massive paw toward {PRONOUN/r_c0/object}. r_c0 wails as {PRONOUN/r_c0/subject} {VERB/r_c0/are/is} mauled and tossed to the side, attempting to scrabble to safety when p_l grabs {PRONOUN/r_c0/poss} scruff and pulls them both to safety. Luckily the bear is uninterested in finishing the job."
                 ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
                 "exp_gained": 0,
                 "relationship_changes": [
                     {
@@ -2260,7 +902,7 @@
                         ],
                         "amount": 10,
                         "log": {
-                            "cats_from": "cat_from was grateful that cat_to helped {PRONOUN/cat_from/object} escape a brown bear."
+                            "cats_from": "cat_from was grateful that cat_to helped {PRONOUN/cat_from/object} flee from a bear."
                         }
                     }
                 ],
@@ -2276,8 +918,8 @@
                             "torn_pelt",
                             "broken_bone"
                         ],
-                        "scar_history": "m_c was scarred after being mauled by a brown bear.",
-                        "death_history": "m_c was killed by their injuries after being mauled by a brown bear."
+                        "scar_history": "m_c was scarred after being mauled by a bear.",
+                        "death_history": "m_c was killed by their injuries after being mauled by a bear."
                     }
                 ]
             },
@@ -2288,9 +930,6 @@
                 "strings": [
                     "r_c0 sneaks towards the bear to try to identify it. Before {PRONOUN/r_c0/subject} {VERB/r_c0/know/knows} it, {PRONOUN/r_c0/subject} {VERB/r_c0/are/is} snout to snout with an angry, slobbering brown bear who swings its massive paw toward {PRONOUN/r_c0/object} batting {PRONOUN/r_c0/object} effortlessly into a nearby tree. The patrol scatters when they see r_c0 is no longer moving."
                 ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
                 "exp_gained": 0,
                 "death": [
                     {
@@ -2354,11 +993,8 @@
                 "outcome_art": "cat_sprites/gen_deadghost_WrSc_EXPLICIT",
                 "outcome_art_clean": "cat_sprites/gen_deadghost_WrSc",
                 "strings": [
-                    "While the patrol decides what to do, the brown bear scents them, charging through the undergrowth toward them with a mighty roar. The carnage is instant as the massive creature's teeth crunch down on poor r_c0 and its paws raze p_l. The survivors return to camp harrowed."
+                    "While the patrol decides what to do, the brown bear scents them, charging through the undergrowth toward them with a mighty roar. The carnage is instant as the massive creature's teeth crunch down on poor r_c0 and its paws raze p_l. What's left of the patrol returns to camp harrowed and shaken."
                 ],
-                "involved_cats": {
-                    "r_c0": {}
-                },
                 "exp_gained": 0,
                 "death": [
                     {
@@ -2379,8 +1015,7 @@
                         "condition": [
                             "shock"
                         ],
-                        "non_lethal": true,
-                        "death_history": "m_c was killed by a brown bear."
+                        "non_lethal": true
                     }
                 ]
             }

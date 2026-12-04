@@ -22,7 +22,7 @@
             ]
         },
         "chance_of_success": 60,
-        "patrol_art": "bord_general_intro",
+        "patrol_art": "backgrounds/bch_ship",
         "intro_strings": [
             "p_l's patrol pads along the shore towards the border. A recent storm washed away some of the markers near the waterline and they need to be refreshed. There in the surf, however, they find a great wooden thing—a piece of a floating nest. Towering over the cats, its jagged edges jut out at broken angles. Beneath the salt, Twoleg scent lingers in the air."
         ],
@@ -235,6 +235,16 @@
                         "log": {
                             "cats_from": "cat_from didn't enjoy patrolling beside a s_c0 stinking of rotting fish due to {PRONOUN/s_c0/poss} own carelessness. Or the looks {PRONOUN/cat_from/subject} got from a o_c_n patrol because of it."
                         }
+                    }
+                ],
+                "condition": [
+                    {
+                        "cats": [
+                            "s_c0"
+                        ],
+                        "condition": [
+                            "stinky"
+                        ]
                     }
                 ]
             }
