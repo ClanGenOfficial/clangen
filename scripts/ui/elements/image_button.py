@@ -6,6 +6,8 @@ from pygame_gui.core import IContainerLikeInterface, UIElement, ObjectID
 from pygame_gui.core.gui_type_hints import RectLike, Coordinate
 from pygame_gui.core.interfaces import IUIManagerInterface, IUIElementInterface
 
+from scripts.ui.focus_matrix import ElementFocusMap
+
 
 class UIImageButton(pygame_gui.elements.UIButton):
     """Subclass of pygame_gui's button class. This allows for auto-scaling of the
@@ -34,7 +36,9 @@ class UIImageButton(pygame_gui.elements.UIButton):
         text_kwargs: Optional[Dict[str, str]] = None,
         tool_tip_text_kwargs: Optional[Dict[str, str]] = None,
         max_dynamic_width: Optional[int] = None,
+        focus_map: ElementFocusMap = None,
     ):
+        self.focus_map = focus_map if focus_map else {}
         self.sound_id = sound_id
         self.mask_padding = mask_padding if mask_padding is not None else 2
         self.mask_info = [relative_rect[0:2], []]
