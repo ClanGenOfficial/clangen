@@ -322,7 +322,6 @@ class Sprites:
         del width, height  # unneeded
 
         data_jsons = (
-            self.EYE_DATA,
             self.EYE_MASK_DATA,
             self.PELT_MASK_DATA,
             self.WHITE_MOSTLY_DATA,
