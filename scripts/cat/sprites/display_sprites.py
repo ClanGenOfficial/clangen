@@ -207,36 +207,9 @@ def _draw_sprite(
             (0, 0),
         )
 
-#!!!Eyes
 
     # draw eyes & scars
-#     sprite_name = (
-#         f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour}_{cat_sprite}"
-#     )
-#     eyes = sprites.sprites[sprite_name].copy()
-#     new_sprite.blit(eyes, (0, 0))
-#     if cat.pelt.eye_colour2 != None:
-#         heterochromia_name = (
-#             f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour2}_{cat_sprite}"
-#         )
-#         eyes2 = sprites.sprites[heterochromia_name].copy()
-#         eyes2.blit(
-#             sprites.sprites[f"heterochromiamask_{cat_sprite}"],
-#             (0, 0),
-#             special_flags=pygame.BLEND_RGBA_MULT,
-#         )
-# 
-#         # Add eye onto cat
-#         new_sprite.blit(eyes2, (0, 0))
-#     
-#
-
-
-
-#Change to pull list of parts from eye_parts_masks,  handle hererochromia too
     palette = sprites.EYE_COLOR_PALETTES[cat.pelt.eye_colour]
-    print(cat.pelt.eye_colour)
-    
     
     for eye_part in ["PUPIL","UPPER","LOWER"]:
         sprite_name = (
@@ -246,15 +219,25 @@ def _draw_sprite(
         eyes.fill(palette[eye_part.lower()], special_flags=pygame.BLEND_RGBA_MULT)
         new_sprite.blit(eyes, (0, 0))
         
-    
-    #print(sprites.EYE_MASK_DATA)
+        if cat.pelt.eye_colour2 != None:
+            palette2 = sprites.EYE_COLOR_PALETTES[cat.pelt.eye_colour2]
+            heterochromia_name = (
+                f"{get_spritesheet(sprites.EYE_MASK_DATA)}{eye_part}_{cat_sprite}"
+            )
+            eyes2 = sprites.sprites[heterochromia_name].copy()
+            
+            eyes2.blit(
+                sprites.sprites[f"heterochromiamask_{cat_sprite}"],
+                (0, 0),
+                special_flags=pygame.BLEND_RGBA_MULT,
+            )
+
+            # Add eye onto cat
+            eyes2.fill(palette2[eye_part.lower()], special_flags=pygame.BLEND_RGBA_MULT)
+            
+            new_sprite.blit(eyes2, (0, 0))
         
 
-    
-    
-    
-    
-    
     
 
     if not scars_hidden:
