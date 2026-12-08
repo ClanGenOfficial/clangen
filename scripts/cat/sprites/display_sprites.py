@@ -210,32 +210,46 @@ def _draw_sprite(
 #!!!Eyes
 
     # draw eyes & scars
-    sprite_name = (
-        f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour}_{cat_sprite}"
-    )
-    eyes = sprites.sprites[sprite_name].copy()
-    new_sprite.blit(eyes, (0, 0))
-    if cat.pelt.eye_colour2 != None:
-        heterochromia_name = (
-            f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour2}_{cat_sprite}"
-        )
-        eyes2 = sprites.sprites[heterochromia_name].copy()
-        eyes2.blit(
-            sprites.sprites[f"heterochromiamask_{cat_sprite}"],
-            (0, 0),
-            special_flags=pygame.BLEND_RGBA_MULT,
-        )
+#     sprite_name = (
+#         f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour}_{cat_sprite}"
+#     )
+#     eyes = sprites.sprites[sprite_name].copy()
+#     new_sprite.blit(eyes, (0, 0))
+#     if cat.pelt.eye_colour2 != None:
+#         heterochromia_name = (
+#             f"{get_spritesheet(sprites.EYE_DATA)}{cat.pelt.eye_colour2}_{cat_sprite}"
+#         )
+#         eyes2 = sprites.sprites[heterochromia_name].copy()
+#         eyes2.blit(
+#             sprites.sprites[f"heterochromiamask_{cat_sprite}"],
+#             (0, 0),
+#             special_flags=pygame.BLEND_RGBA_MULT,
+#         )
+# 
+#         # Add eye onto cat
+#         new_sprite.blit(eyes2, (0, 0))
+#     
+#
 
-        # Add eye onto cat
-        new_sprite.blit(eyes2, (0, 0))
+
+
+#Change to pull list of parts from eye_parts_masks,  handle hererochromia too
+    palette = sprites.EYE_COLOR_PALETTES[cat.pelt.eye_colour]
+    print(cat.pelt.eye_colour)
     
     
-    sprite_name = (
-        f"{get_spritesheet(sprites.EYE_MASK_DATA)}{'pupil'}_{cat_sprite}"
-        #f"{get_spritesheet(sprites.EYE_MASK_DATA)}{cat.pelt.eye_colour}_{cat_sprite}"
-    )
-    eyes = sprites.sprites[sprite_name].copy()
-    new_sprite.blit(eyes, (0, 0))
+    for eye_part in ["PUPIL","UPPER","LOWER"]:
+        sprite_name = (
+            f"{get_spritesheet(sprites.EYE_MASK_DATA)}{eye_part}_{cat_sprite}"
+        )
+        eyes = sprites.sprites[sprite_name].copy()
+        eyes.fill(palette[eye_part.lower()], special_flags=pygame.BLEND_RGBA_MULT)
+        new_sprite.blit(eyes, (0, 0))
+        
+    
+    #print(sprites.EYE_MASK_DATA)
+        
+
     
     
     

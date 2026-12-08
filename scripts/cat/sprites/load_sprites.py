@@ -106,6 +106,10 @@ class Sprites:
 
     with open("sprites/dicts/eye_sprite_data.json", "r", encoding="utf-8") as read_file:
         EYE_DATA = ujson.loads(read_file.read())
+    
+    with open("sprites/dicts/eye_color_palettes.json", "r", encoding="utf-8") as read_file:
+        EYE_COLOR_PALETTES = ujson.loads(read_file.read())
+
 
     with open(
         "sprites/dicts/white_patches_mostly_sprite_data.json", "r", encoding="utf-8"
