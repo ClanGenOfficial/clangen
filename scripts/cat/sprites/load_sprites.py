@@ -100,7 +100,7 @@ class Sprites:
         
 
     with open(
-        "sprites/dicts/EYE_PARTS_MASKS.json", "r", encoding="utf-8"
+        "sprites/dicts/EYE_PARTS_MASKS_DATA.json", "r", encoding="utf-8"
     ) as read_file:
         EYE_MASK_DATA = ujson.loads(read_file.read())
 
