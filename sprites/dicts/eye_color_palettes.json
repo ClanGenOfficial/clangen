@@ -1,0 +1,247 @@
+{
+    "YELLOW": {
+        "pupil": "#b79d45",
+        "upper": "#e6d939",
+        "lower": "#fef862"
+    },
+    "AMBER": {
+        "pupil": "#be6b2c",
+        "upper": "#e09f4e",
+        "lower": "#f2e37d"
+    },
+    "HAZEL": {
+        "pupil": "#535b33",
+        "upper": "#8f9b5b",
+        "lower": "#c9a479"
+        },
+    "PALEGREEN": {
+        "pupil": "#3c8047",
+        "upper": "#81bc5d",
+        "lower": "#dbea8e"
+        },
+    "GREEN": {
+        "pupil": "#2f6659",
+        "upper": "#5a9b6c",
+        "lower": "#76df66"
+        },
+    "BLUE": {
+        "pupil": "#3755aa",
+        "upper": "#6ab9db",
+        "lower": "#a8eef0"
+        },
+    "DARKBLUE": {
+        "pupil": "#16284e",
+        "upper": "#2a3085",
+        "lower": "#5071b6"
+        },
+    "GREY": {
+        "pupil": "#3a3d35",
+        "upper": "#7b8272",
+        "lower": "#a9a7a3"
+        },
+    "CYAN": {
+        "pupil": "#4496a6",
+        "upper": "#68e1cd",
+        "lower": "#c9fff6"
+        },
+    "EMERALD": {
+        "pupil": "#243d49",
+        "upper": "#3a7f79",
+        "lower": "#46b16e"
+        },
+    "HEATHERBLUE": {
+        "pupil": "#602593",
+        "upper": "#9f67c2",
+        "lower": "#7f9cd2"
+        },
+    "SUNLITICE": {
+        "pupil": "#6e582c",
+        "upper": "#ddd66b",
+        "lower": "#9af9ff"
+        },
+    "COPPER": {
+        "pupil": "#642508",
+        "upper": "#a6530f",
+        "lower": "#d87c36"
+        },
+    "SAGE": {
+        "pupil": "#2e351e",
+        "upper": "#667640",
+        "lower": "#869a56"
+        },
+    "COBALT": {
+        "pupil": "#072b4e",
+        "upper": "#2e43c7",
+        "lower": "#4ea8ff"
+        },
+    "PALEBLUE": {
+        "pupil": "#4a73c1",
+        "upper": "#72b0f2",
+        "lower": "#abdae1"
+        },
+    "BRONZE": {
+        "pupil": "#492f3a",
+        "upper": "#6f4419",
+        "lower": "#9c652c"
+        },
+    "SILVER": {
+        "pupil": "#7c6d5a",
+        "upper": "#b2a697",
+        "lower": "#dccab4"
+        },
+    "PALEYELLOW": {
+        "pupil": "#b8a03e",
+        "upper": "#e6d296",
+        "lower": "#fffab3"
+        },
+    "GOLD": {
+        "pupil": "#6e582c",
+        "upper": "#cea646",
+        "lower": "#fffab3"
+        },
+    "GREENYELLOW": {
+        "pupil": "#868043",
+        "upper": "#b0be6e",
+        "lower": "#f2e37d"
+        },
+    "ORANGE": {
+        "pupil": "#ae2b08",
+        "upper": "#fe6e14",
+        "lower": "#ffaa40"
+        },
+    "DAWN": {
+        "pupil": "#341a3a",
+        "upper": "#b24342",
+        "lower": "#e18957"
+        },
+    "DUSK": {
+        "pupil": "#261e26",
+        "upper": "#4b3c44",
+        "lower": "#925961"
+        },
+    "AURORA": {
+        "pupil": "#300032",
+        "upper": "#134d74",
+        "lower": "#43bd8e"
+        },
+    "FOREST": {
+        "pupil": "#06524e",
+        "upper": "#64b688",
+        "lower": "#e2fecb"
+        },
+    "MUSTARD": {
+        "pupil": "#744412",
+        "upper": "#ba7e3b",
+        "lower": "#e9a72b"
+        },
+    "EARTHY": {
+        "pupil": "#282a18",
+        "upper": "#6f4e25",
+        "lower": "#b57630"
+        },
+    "SEA": {
+        "pupil": "#0a3045",
+        "upper": "#2b6f7a",
+        "lower": "#7aabb8"
+        },
+    "BLUEBELL": {
+        "pupil": "#1b0f45",
+        "upper": "#4e3d8a",
+        "lower": "#6077ca"
+        },
+    "OLIVE": {
+        "pupil": "#202901",
+        "upper": "#455900",
+        "lower": "#708400"
+        },
+    "CATTAIL": {
+        "pupil": "#2d2300",
+        "upper": "#414a0b",
+        "lower": "#785329"
+        },
+    "GRASSYGREEN": {
+        "pupil": "#204a00",
+        "upper": "#717d1e",
+        "lower": "#cba863"
+        },
+    "FERN": {
+        "pupil": "#002319",
+        "upper": "#255332",
+        "lower": "#4a943f"
+        },
+    "LICHEN": {
+        "pupil": "#565c48",
+        "upper": "#909e6e",
+        "lower": "#b0c082"
+        },
+    "MOSSY": {
+        "pupil": "#001600",
+        "upper": "#002800",
+        "lower": "#607400"
+        },
+    "LEAF": {
+        "pupil": "#204b2c",
+        "upper": "#247e50",
+        "lower": "#8fcd5f"
+        },
+    "AQUAMARINE": {
+        "pupil": "#4d5883",
+        "upper": "#75bbb4",
+        "lower": "#86eeae"
+        },
+    "CACTUS": {
+        "pupil": "#575519",
+        "upper": "#83a05b",
+        "lower": "#cc862c"
+        },
+    "MAPLE": {
+        "pupil": "#3f0405",
+        "upper": "#72413f",
+        "lower": "#d9b283"
+        },
+    "LIME": {
+        "pupil": "#003100",
+        "upper": "#4e910a",
+        "lower": "#a0c71e"
+        },
+    "SAND": {
+        "pupil": "#603b23",
+        "upper": "#ac8b5b",
+        "lower": "#d5b689"
+        },
+    "PERIWINKLE": {
+        "pupil": "#3a3865",
+        "upper": "#73709b",
+        "lower": "#a5a3cc"
+        },
+    "WILDFIRE": {
+        "pupil": "#3e1213",
+        "upper": "#a51f21",
+        "lower": "#d05a29"
+        },
+    "WALNUT": {
+        "pupil": "#3a1800",
+        "upper": "#47423e",
+        "lower": "#857868"
+        },
+    "SWAMP": {
+        "pupil": "#192f00",
+        "upper": "#415f44",
+        "lower": "#6985ab"
+        },
+    "ALGAE": {
+        "pupil": "#135271",
+        "upper": "#85ab78",
+        "lower": "#c0cec3"
+        },
+    "STORM": {
+        "pupil": "#23204d",
+        "upper": "#4d5365",
+        "lower": "#7285a6"
+        },
+    "PERIDOT": {
+        "pupil": "#4d8364",
+        "upper": "#b1bb97",
+        "lower": "#cee0d6"
+        }
+}

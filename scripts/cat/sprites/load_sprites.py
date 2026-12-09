@@ -97,9 +97,19 @@ class Sprites:
         "sprites/dicts/pelt_parts_masks_data.json", "r", encoding="utf-8"
     ) as read_file:
         PELT_MASK_DATA = ujson.loads(read_file.read())
+        
+
+    with open(
+        "sprites/dicts/EYE_PARTS_MASKS_DATA.json", "r", encoding="utf-8"
+    ) as read_file:
+        EYE_MASK_DATA = ujson.loads(read_file.read())
 
     with open("sprites/dicts/eye_sprite_data.json", "r", encoding="utf-8") as read_file:
         EYE_DATA = ujson.loads(read_file.read())
+    
+    with open("sprites/dicts/eye_color_palettes.json", "r", encoding="utf-8") as read_file:
+        EYE_COLOR_PALETTES = ujson.loads(read_file.read())
+
 
     with open(
         "sprites/dicts/white_patches_mostly_sprite_data.json", "r", encoding="utf-8"
@@ -312,7 +322,7 @@ class Sprites:
         del width, height  # unneeded
 
         data_jsons = (
-            self.EYE_DATA,
+            self.EYE_MASK_DATA,
             self.PELT_MASK_DATA,
             self.WHITE_MOSTLY_DATA,
             self.WHITE_HIGH_DATA,
